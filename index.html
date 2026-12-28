@@ -1,0 +1,552 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QMNSP @ HRI: Quantum Matter and Non-equilibrium Statistical Physics</title>
+<meta name="description" content="Theory group at the Harish-Chandra Research Institute, Prayagraj, India. Time crystals, fractons, quantum chaos, topology and how quantum systems fail to reach equilibrium.">
+<link rel="canonical" href="https://manojitphysicscode72.github.io/qmnsp/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://manojitphysicscode72.github.io/qmnsp/">
+<meta property="og:title" content="QMNSP @ HRI: Quantum Matter and Non-equilibrium Statistical Physics">
+<meta property="og:description" content="Theory group at the Harish-Chandra Research Institute, Prayagraj, India. Time crystals, fractons, quantum chaos, topology and how quantum systems fail to reach equilibrium.">
+<meta property="og:image" content="https://manojitphysicscode72.github.io/qmnsp/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#34184f">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" type="image/png" sizes="64x64">
+<link rel="preload" href="anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Anek Latin, Copyright The Anek Project Authors, SIL Open Font License 1.1 (https://openfontlicense.org) */
+@font-face{font-family:'Anek Latin';src:url(anek-latin.woff2) format('woff2');font-weight:100 800;font-stretch:75% 125%;font-display:swap}
+html{scroll-behavior:smooth;scroll-padding-top:66px;-webkit-text-size-adjust:100%}
+@media (max-width:700px){html{scroll-padding-top:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:#fff}
+a{color:var(--link,#7a2f8f);text-underline-offset:3px}a:hover{color:var(--ink,#1b0d2b)}
+.lt a{color:#fff}.lt a:hover{color:var(--on)}.hl a,.dk a,.dk a:hover{color:inherit}.hl a:hover{color:var(--hb)}
+.wrap{max-width:1240px;margin:0 auto;padding-left:clamp(16px,4vw,40px);padding-right:clamp(16px,4vw,40px);box-sizing:border-box}
+.news{border-top:2px solid var(--nt);padding-top:12px}.news h3{margin:2px 0 8px;font-size:24px;line-height:1.15;font-stretch:90%}.news p{margin:0}.news small{font-size:15px;font-weight:600}
+.fig canvas{display:block;width:100%;aspect-ratio:5/3;margin-bottom:10px;background:#1b0d2b}.fig label{display:flex;justify-content:space-between;gap:12px;font-size:16px}.fig output{font-weight:600}.fig input{width:100%;margin-bottom:8px}.fig h3{margin:0 0 6px;font-size:26px;line-height:1.12;font-stretch:88%}.fig p{margin:0}.fig p+p{margin-top:8px;font-size:15px;line-height:1.45;color:var(--soft)}
+.yr{display:grid;grid-template-columns:90px minmax(0,1fr);gap:0 26px;margin-top:26px}.yr h3{padding-top:14px}.pubs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 34px}.pub{border-top:1px solid var(--dl);padding:16px 0 20px}.pub a{display:block;font-size:20px;font-weight:600;line-height:1.25;margin-bottom:6px;text-decoration-thickness:1px}.pub p{margin:0;font-size:16px;line-height:1.4;color:var(--dt)}.pub b{color:#fff;font-weight:600}.pub p+p{color:var(--on)}
+.grp{margin:0 0 34px}.grp>h3{margin:0 0 16px;padding-top:12px;border-top:2px solid var(--link);font-size:22px;line-height:1.15;font-stretch:90%}.ppl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:30px 24px}
+.row{display:grid;gap:0 24px}.row.a{grid-template-columns:1fr}.row.c{grid-template-columns:1fr}.two .ppl{grid-template-columns:1fr 1fr}.row.a .grp:not(.two) .ppl{grid-template-columns:1fr}.five .ppl{grid-template-columns:repeat(6,1fr)}
+.who h4{margin:12px 0 0;font-size:20px;line-height:1.15}.who p{margin:5px 0 4px;font-size:16px;line-height:1.38;color:var(--soft)}.who small{display:block;font-size:15px;margin-top:3px}.who a{display:inline-block;font-size:15px;line-height:1.3;padding:3px 0;margin-right:14px}
+.row.a .who{display:grid;grid-template-columns:minmax(110px,200px) minmax(0,1fr);gap:22px;align-items:start}.row.a .who p{max-width:680px}.row.a .who h4{margin-top:0;font-size:23px}.row.a .solo .who{grid-template-columns:minmax(96px,150px) minmax(0,1fr)}.row.a .past{margin-bottom:0}.row.a .past h4{font-size:20px}
+.pic{position:relative;display:block;aspect-ratio:1;border-radius:4px;overflow:hidden;background:#fff;isolation:isolate}.pic img{display:block;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05) brightness(1.16);transition:filter .3s}.pic::before,.pic::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;transition:opacity .3s}.pic::before{background:color-mix(in srgb,var(--link) 19%,#fff);mix-blend-mode:multiply}.pic::after{background:color-mix(in srgb,var(--link) 34%,var(--ink));mix-blend-mode:lighten}
+.site-Plum .pic::before{background:var(--hs)}.site-Plum .pic::after{background:var(--h)}
+.lit .pic img,.fullphotos .pic img{filter:none}.lit .pic::before,.lit .pic::after,.fullphotos .pic::before,.fullphotos .pic::after{opacity:0}.lit .pic{outline:3px solid var(--on);outline-offset:3px}.who{transition:opacity .3s}.dim{opacity:.38}
+.went{display:grid;grid-template-columns:minmax(0,344px) minmax(0,1fr);gap:40px 28px}.ev{border-top:1.5px solid var(--ink);padding:9px 0 13px}.ev h4{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 14px;margin:0 0 2px;font-size:18px;line-height:1.35}.ev h4 span+span{font-weight:400;font-size:16px}.won{white-space:nowrap}.ev p{margin:0;text-wrap:pretty;font-size:16px;line-height:1.4}.ev a{color:inherit}
+#who{min-height:196px;display:flex;align-items:center}#tail{position:absolute;right:0;top:0;width:min(55%,900px);height:100%;z-index:-1;cursor:grab;touch-action:pan-y}#who{pointer-events:none}#who>div{pointer-events:auto}
+@media (max-width:700px){#bar{position:relative!important}}
+@media (max-width:900px){#who{min-height:0;padding-top:28px;padding-bottom:206px}#tail{width:100%;height:200px;top:auto;bottom:38px}.yr,.went{grid-template-columns:minmax(0,1fr)}.row.a,.row.c,.two .ppl{grid-template-columns:1fr}.five .ppl{grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr))}.row.a .who{grid-template-columns:minmax(96px,150px) minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.who,.pic img,.pic::before,.pic::after{transition:none}}
+.chip{font:inherit;font-size:16px;min-height:44px;padding:6px 14px;border-radius:4px;border:1.5px solid var(--link);background:#fff;color:var(--ink);cursor:pointer}.chip[aria-pressed=true]{background:var(--link);border-color:var(--link);color:#fff}
+.dbtn{flex:1 1 auto;font:inherit;font-size:15px;min-height:44px;padding:4px 10px;background:none;color:#fff;border:1.5px solid var(--dt);border-radius:4px;cursor:pointer}.dbtn:hover{background:var(--on);border-color:var(--on);color:var(--d)}
+input[type=range]{height:34px;margin:0;accent-color:var(--on);cursor:pointer}.off{display:none!important}
+:focus-visible{outline:3px solid var(--hb);outline-offset:3px}
+.site-Plum{--cr:#fff0e9;--h:#34184f;--h2:#57337d;--hb:#ff7a59;--ht:#ffffff;--hs:#dccdec;--d:#1b0d2b;--dt:#bfaed3;--dl:#4b3466;--on:#ffa488;--nb:#ffd3c2;--nt:#1b0d2b;--jb:#ff7a59;--jt:#1b0d2b;--ink:#1b0d2b;--soft:#5b4d6d;--pale:#f5effb;--link:#7a2f8f;--ac:#ff7a59;--act:#1b0d2b;--c1:#34184f;--c2:#64408c}
+@media (max-width:700px){#bar .wrap>a:last-child{order:1;width:46px!important;height:46px!important}#bar .wrap>a:last-child img{width:38px!important}#bar nav{order:2;width:100%;justify-content:space-between;gap:0 8px!important;font-size:16px}}
+</style>
+</head>
+<body>
+<div id="page" class="site-Plum" style="font-family: 'Anek Latin', system-ui, sans-serif; font-size: 17px; line-height: 1.5; color: var(--ink); background: #ffffff; width: 100%">
+
+<div id="bar" class="hl" style="background: var(--h); color: var(--ht); position: sticky; top: 0; z-index: 5; box-shadow: 0 1px 0 color-mix(in srgb, var(--ht) 16%, transparent)">
+<div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; gap: 0 24px; padding-top: 6px; padding-bottom: 6px">
+<a class="hl" href="#home" style="display: flex; align-items: center; gap: 12px; text-decoration: none; font-size: 21px; font-weight: 700; margin-right: auto"><svg viewBox="0 0 100 100" aria-hidden="true" style="width: 50px; height: 50px"><g style="fill: color-mix(in srgb, var(--ht) 42%, var(--h))"><circle cx="6" cy="6" r="1.9"/><circle cx="17" cy="6" r="1.9"/><circle cx="28" cy="6" r="1.9"/><circle cx="39" cy="6" r="1.9"/><circle cx="50" cy="6" r="1.9"/><circle cx="61" cy="6" r="1.9"/><circle cx="72" cy="6" r="1.9"/><circle cx="83" cy="6" r="1.9"/><circle cx="94" cy="6" r="1.9"/><circle cx="6" cy="17" r="1.9"/><circle cx="17" cy="17" r="1.9"/><circle cx="28" cy="17" r="1.9"/><circle cx="72" cy="17" r="1.9"/><circle cx="83" cy="17" r="1.9"/><circle cx="94" cy="17" r="1.9"/><circle cx="6" cy="28" r="1.9"/><circle cx="17" cy="28" r="1.9"/><circle cx="39" cy="28" r="1.9"/><circle cx="50" cy="28" r="1.9"/><circle cx="61" cy="28" r="1.9"/><circle cx="83" cy="28" r="1.9"/><circle cx="94" cy="28" r="1.9"/><circle cx="6" cy="39" r="1.9"/><circle cx="28" cy="39" r="1.9"/><circle cx="39" cy="39" r="1.9"/><circle cx="50" cy="39" r="1.9"/><circle cx="61" cy="39" r="1.9"/><circle cx="72" cy="39" r="1.9"/><circle cx="94" cy="39" r="1.9"/><circle cx="6" cy="50" r="1.9"/><circle cx="28" cy="50" r="1.9"/><circle cx="39" cy="50" r="1.9"/><circle cx="50" cy="50" r="1.9"/><circle cx="61" cy="50" r="1.9"/><circle cx="72" cy="50" r="1.9"/><circle cx="94" cy="50" r="1.9"/><circle cx="6" cy="61" r="1.9"/><circle cx="28" cy="61" r="1.9"/><circle cx="39" cy="61" r="1.9"/><circle cx="50" cy="61" r="1.9"/><circle cx="72" cy="61" r="1.9"/><circle cx="94" cy="61" r="1.9"/><circle cx="6" cy="72" r="1.9"/><circle cx="17" cy="72" r="1.9"/><circle cx="39" cy="72" r="1.9"/><circle cx="50" cy="72" r="1.9"/><circle cx="61" cy="72" r="1.9"/><circle cx="83" cy="72" r="1.9"/><circle cx="94" cy="72" r="1.9"/><circle cx="6" cy="83" r="1.9"/><circle cx="17" cy="83" r="1.9"/><circle cx="28" cy="83" r="1.9"/><circle cx="72" cy="83" r="1.9"/><circle cx="94" cy="83" r="1.9"/><circle cx="6" cy="94" r="1.9"/><circle cx="17" cy="94" r="1.9"/><circle cx="28" cy="94" r="1.9"/><circle cx="39" cy="94" r="1.9"/><circle cx="50" cy="94" r="1.9"/><circle cx="61" cy="94" r="1.9"/><circle cx="72" cy="94" r="1.9"/><circle cx="83" cy="94" r="1.9"/></g><g style="fill: var(--hb)"><circle cx="39" cy="17" r="4.9"/><circle cx="50" cy="17" r="4.9"/><circle cx="61" cy="17" r="4.9"/><circle cx="28" cy="28" r="4.9"/><circle cx="72" cy="28" r="4.9"/><circle cx="17" cy="39" r="4.9"/><circle cx="83" cy="39" r="4.9"/><circle cx="17" cy="50" r="4.9"/><circle cx="83" cy="50" r="4.9"/><circle cx="17" cy="61" r="4.9"/><circle cx="83" cy="61" r="4.9"/><circle cx="28" cy="72" r="4.9"/><circle cx="39" cy="83" r="4.9"/><circle cx="50" cy="83" r="4.9"/><circle cx="61" cy="83" r="4.9"/></g><g style="fill: var(--ht)"><circle cx="61" cy="61" r="4.9"/><circle cx="72" cy="72" r="4.9"/><circle cx="83" cy="83" r="4.9"/><circle cx="94" cy="94" r="4.9"/></g></svg>QMNSP @ HRI</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 0 20px; line-height: 44px">
+<a href="#news" style="text-decoration: none">News</a>
+<a href="#research" style="text-decoration: none">Research</a>
+<a href="#publications" style="text-decoration: none">Publications</a>
+<a href="#team" style="text-decoration: none">Team</a>
+<a href="#activities" style="text-decoration: none">Activities</a>
+</nav>
+<a href="http://www.hri.res.in/" style="width: 54px; height: 54px; border-radius: 50%; overflow: hidden; background: #ffffff; display: grid; place-items: center"><img src="hri-logo.png" alt="Harish-Chandra Research Institute" width="295" height="313" style="width: 45px; height: auto; display: block"></a>
+</div>
+</div>
+
+<header id="home" class="hl" style="position: relative; isolation: isolate; overflow: hidden; background: var(--h); color: var(--ht)">
+<canvas id="field" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1"></canvas>
+<div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; gap: 36px 72px; padding-top: clamp(36px, 5vw, 64px); padding-bottom: clamp(36px, 5vw, 64px)">
+<div style="flex: 999 1 480px; min-width: 0">
+<h1 style="margin: 0; font-size: clamp(35px, 5.4vw, 66px); line-height: 1.05; font-weight: 700; font-stretch: 88%; max-width: 9em">Quantum Matter and <span style="white-space: nowrap">Non-equilibrium</span> Statistical Physics</h1>
+<p style="margin: 18px 0 0; font-size: 28px; line-height: 1.2; font-weight: 700; font-stretch: 88%; color: var(--on)">More is different. <a href="https://doi.org/10.1126/science.177.4047.393" style="font-size: 16px; font-weight: 400; font-stretch: 100%; color: #ffffff; white-space: nowrap">P. W. Anderson, 1972</a></p>
+<p style="margin: 16px 0 0; font-size: 20px; max-width: 52ch">We are theorists at the <a href="http://www.hri.res.in/">Harish-Chandra Research Institute</a> in Prayagraj, India. We study what many quantum particles do together, especially when they refuse to settle into equilibrium.</p>
+<p style="margin: 26px 0 0; font-size: 16px; max-width: 58ch">The background is a model magnet, calculated live. Every spin follows the same rule. Change how many there are and watch what a crowd can do.</p>
+</div>
+<div id="dial" style="flex: 1 1 390px; max-width: 400px; box-sizing: border-box; background: var(--d); color: #ffffff; border-radius: 6px; padding: 20px 22px 12px">
+<p id="state" aria-live="polite" style="margin: 0; font-size: 30px; line-height: 1.1; font-weight: 700; font-stretch: 88%; color: var(--on)">Two phases</p>
+<p id="why" style="margin: 4px 0 0; font-size: 16px; line-height: 1.35; min-height: 2.7em">Light and dark regions separate, with a sharp border between them.</p>
+<canvas id="dia" role="img" aria-label="Phase diagram: temperature upward, share of the light phase across. Drag the point to move it." style="display: block; width: calc(100% + 28px); margin: 8px -14px 6px; height: 230px; cursor: grab; touch-action: none"></canvas>
+<label for="nn" style="display: flex; justify-content: space-between; font-size: 16px">How many spins <output id="nno" style="font-weight: 600">1</output></label>
+<input type="range" id="nn" min="0" max="6" step="1" style="width: 100%">
+<label for="tp" style="display: flex; justify-content: space-between; font-size: 16px">Temperature <output id="tpo" style="font-weight: 600">0.72 Tc</output></label>
+<input type="range" id="tp" min="50" max="150" style="width: 100%">
+<div id="presets" style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px">
+<button type="button" class="dbtn" data-t="0.72">Two phases</button>
+<button type="button" class="dbtn" data-t="1">Critical</button>
+<button type="button" class="dbtn" data-t="1.4">Mixed</button>
+<button type="button" class="dbtn">Shuffle</button>
+</div>
+<div style="display: flex; justify-content: space-between; gap: 16px"><button type="button" class="still" style="font: inherit; font-size: 15px; min-height: 44px; background: none; border: 0; padding: 0; color: #ffffff; text-decoration: underline; cursor: pointer">Pause motion</button><button type="button" id="one" style="font: inherit; font-size: 15px; min-height: 44px; background: none; border: 0; padding: 0; color: #ffffff; text-decoration: underline; cursor: pointer">Start again from one</button></div>
+</div>
+</div>
+</header>
+
+<section id="news" class="dk" style="background: var(--nb); color: var(--nt); padding: clamp(36px, 3.5vw, 44px) 0">
+<div class="wrap">
+<h2 style="margin: 0 0 26px; font-size: clamp(34px, 5vw, 50px); line-height: 1.05; font-weight: 700; font-stretch: 88%">News</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 28px 32px">
+<article class="news"><small>March 2027</small><h3>Upcoming conference</h3><p>Our group will be organizing “<a href="#activities">Non-equilibrium Correlated Systems</a>”, 23–27 March 2027.</p></article>
+<article class="news"><small>January 2027</small><h3>New paper coming to arXiv</h3><p>“<a href="https://manojitq.github.io/website/#publications">Tuning quantum chaos and entanglement in a collective spin system through Janus driving</a>”, by Manojit Paramanik and Sayan Choudhury.</p></article>
+<article class="news"><small>December 2026</small><h3>Paper accepted in Physical Review Letters</h3><p>“<a href="https://arxiv.org/abs/2605.30421">Topological phenomena protected by diabolical textures</a>”, by Sayantan Mandal, Neelima Pulletikurty and Abhishodh Prakash.</p></article>
+<article class="news"><small>November 2026</small><h3>Best Poster and Best Flash Talk</h3><p>Jahid Akhtar Khan won both at YIMQCMT 2026, SINP Kolkata.</p></article>
+<article class="news"><small>November 2026</small><h3>Best Poster</h3><p>Debashish Dutta won at Quantum Peeks 2026, IIT Mandi.</p></article>
+<article class="news"><small>April 2026</small><h3>Prime Minister Early Career Research Grant</h3><p>Awarded to Dr. Abhishodh Prakash by ANRF, for theoretical work on topological quantum families.</p></article>
+<article class="news"><small>Current funding</small><h3>National Quantum Mission support</h3><p>Dr. Sayan Choudhury’s research is supported by the Government of India’s National Quantum Mission.</p></article>
+<article class="news"><small>July 2025</small><h3>Paper published in Physical Review Letters</h3><p>“<a href="https://doi.org/10.1103/bzcf-gm89">Counterdiabatic route to entanglement steering and dynamical freezing in the Floquet Lipkin-Meshkov-Glick model</a>”, by Nakshatra Gangopadhay and Sayan Choudhury.</p></article>
+</div>
+</div>
+</section>
+
+<section id="research" style="padding: clamp(36px, 3.5vw, 44px) 0">
+<div class="wrap">
+<div style="display: flex; flex-wrap: wrap; gap: 16px 40px; align-items: end; justify-content: space-between">
+<div style="max-width: 640px"><h2 style="margin: 0; font-size: clamp(34px, 5vw, 50px); line-height: 1.05; font-weight: 700; font-stretch: 88%">Research</h2>
+<p style="margin: 12px 0 0; color: var(--soft)">We study phases beyond the textbook framework and quantum systems far from equilibrium, with links to ultracold-atom experiments, quantum simulators and metrology. Each figure recalculates a model from one of our papers, live in your browser. Move its slider and see what changes.</p></div>
+<button type="button" class="chip still" style="font-weight: 600">Pause motion</button>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 34px 32px; margin-top: 30px">
+<article class="fig"><canvas id="f1" role="img" aria-label="Two towers of dots, one layer per kick, whose dots line up in columns when a beat repeats, beside a map of order and chaos"></canvas><label for="s1">Kick on half B <output id="o1"></output></label><input type="range" id="s1" min="50" max="500" step="5"><h3>Time crystals and driven systems</h3><p>Periodic and quasi-periodic driving to build long-lived phases that avoid heating up, including time crystals.</p><p>Each layer is one kick; the dot is where the spin points. A repeating beat lines the dots up in columns: a crystal in time. Drag the point on the map to explore. From <a href="https://arxiv.org/abs/2512.20603">Mishra and Choudhury</a>.</p></article>
+<article class="fig"><canvas id="f4" role="img" aria-label="Paths of ninety particles, narrow in the middle and spreading in both directions of time"></canvas><label for="s4">Time from the Janus point <output id="o4"></output></label><input type="range" id="s4" min="0" max="100" step="1"><h3>Fractons</h3><p>Particles that cannot move alone, because their dipole moment is conserved. Together they cluster, break ergodicity and pick out an arrow of time.</p><p>Each line is one fracton’s path. From its smallest size, the Janus point, this universe grows both ways, so each half has its own arrow of time. Thick paths stay bound together. Drag to turn it. From <a href="https://arxiv.org/abs/2608.07672">Singh, Jatkar, Sondhi and Prakash</a>.</p></article>
+<article class="fig"><canvas id="f2" role="img" aria-label="A globe of starting directions, dark where motion is calm and bright where it is chaotic, beside curves of entanglement and sensing"></canvas><label for="s2">Spins with the second kick <output id="o2"></output></label><input type="range" id="s2" min="0" max="100" step="1"><h3>Quantum chaos and metrology</h3><p>How chaos shows up in quantum systems, how it creates entanglement, and how it can make sensors more precise.</p><p>Two nearly identical copies of one large spin: where the globe is bright they soon part ways, which is chaos. Drag to turn it. The dashed line is the most entanglement a uniform top can reach. From <a href="https://manojitq.github.io/website/#publications">Paramanik and Choudhury</a>.</p></article>
+<article class="fig"><canvas id="f9" role="img" aria-label="A coloured double cone of energy bands, cut by a level that carries a field of arrows"></canvas><label for="s9">Chemical potential <output id="o9"></output></label><input type="range" id="s9" min="-80" max="80" step="1"><h3>Topological textures</h3><p>Hidden winding patterns inside phases that look featureless, and what they force to happen at defects and edges.</p><p>Two energy bands meet at a single point. Colours and arrows show the Berry phase, which turns exactly once around it. Edge states (thick lines) start there. Move the level and the point opens into a metal. Drag to turn it. From <a href="https://arxiv.org/abs/2605.20339">Singam, Jones and Prakash</a>.</p></article>
+<article class="fig"><canvas id="f8" role="img" aria-label="Two globes with a cloud on each: one cloud stays a compact spot, the other spreads everywhere"></canvas><label for="s8">Strength of steering <output id="o8"></output></label><input type="range" id="s8" min="0" max="100" step="5"><h3>Dynamical freezing</h3><p>Drives designed so that a system comes back to itself after every cycle, instead of heating up.</p><p>Two copies of 100 driven spins, each drawn as a cloud on a globe. With steering, the cloud is squeezed in every cycle and then returns. Without it, the cloud smears out and stays entangled. Drag to turn. From <a href="https://arxiv.org/abs/2409.17198">Gangopadhay and Choudhury</a>.</p></article>
+<article class="fig"><canvas id="f5" role="img" aria-label="A ring of spins joined by a web of links, with a glow that spreads through the web or stays put"></canvas><label for="s5">Strength of random fields <output id="o5"></output></label><input type="range" id="s5" min="0" max="40" step="1"><h3>Thermalization and how it fails</h3><p>Why isolated quantum systems usually forget how they started, and how some manage to remember, with or without disorder.</p><p>A ring of spins linked at distances 1, 2, 4, 8 and so on. A flipped spin escapes through the web at once. Random fields, drawn as heights, can hold it back. Click a spin to start there. From <a href="https://arxiv.org/abs/2603.04220">Singh and Choudhury</a>.</p></article>
+<article class="fig"><canvas id="f7" role="img" aria-label="A wave on a ladder piling up at one end, above a map of settings and a plot of complex energies"></canvas><label for="s7">One-way hopping <output id="o7"></output></label><input type="range" id="s7" min="0" max="120" step="1"><h3>Non-Hermitian physics</h3><p>Systems with gain, loss or one-way hopping, where energies can be complex and the edges can change everything.</p><p>A wave on a ladder that favours one direction. It piles up at one end, or stays caged at special settings. Drag the point on the map. Loops: energies of a closed ring; dots: an open ladder. From <a href="https://arxiv.org/abs/2512.20614">Dutta and Choudhury</a>.</p></article>
+<article class="fig"><canvas id="f6" role="img" aria-label="Two atoms spreading over time, leaning to the right"></canvas><label for="s6">Bias to the right <output id="o6"></output></label><input type="range" id="s6" min="0" max="25" step="1"><h3>Ultracold atoms and quantum walks</h3><p>Quantum gases in optical lattices, atoms with SU(N) symmetry, and how interacting particles spread.</p><p>Two atoms start on one site and can hop more easily to the right. The bright inner track is the pair moving together. From <a href="https://arxiv.org/abs/2511.03613">Anisur, Singh and Choudhury</a>.</p></article>
+<article class="fig"><canvas id="f3" role="img" aria-label="A spiral staircase winding around a straight line, with charge gathered on its steps, above a chart of energy levels"></canvas><label for="s3">Shift off the line <output id="o3"></output></label><input type="range" id="s3" min="-150" max="150" step="1"><h3>Criticality and topological families</h3><p>Multiversality, unnecessary criticality and Landau-incompatible transitions, and the topological families of states behind them.</p><p>The settings of this chain wind around a line where the energy gap closes. Each turn traps one charge. Slide it off the line and, at a critical point, the charge escapes. Hollow beads: missing charge. Drag to turn it. From <a href="https://arxiv.org/abs/2605.30421">Mandal, Pulletikurty and Prakash</a>.</p></article>
+</div>
+</div>
+</section>
+
+<section id="publications" class="lt" style="background: var(--d); color: #ffffff; padding: clamp(36px, 3.5vw, 44px) 0">
+<div class="wrap">
+<h2 style="margin: 0; font-size: clamp(34px, 5vw, 50px); line-height: 1.05; font-weight: 700; font-stretch: 88%">Recent publications</h2>
+<p style="margin: 12px 0 0; color: var(--dt)">Members of the group, past and present, are in bold. Full lists: <a href="https://sites.google.com/view/abhishodh/home">Dr. Abhishodh Prakash</a> and <a href="https://sites.google.com/cornell.edu/sayan/cv">Dr. Sayan Choudhury</a>.</p>
+<div class="yr">
+<h3 style="margin: 0; font-size: 36px; line-height: 1; font-stretch: 88%; color: var(--on)">2027</h3>
+<div class="pubs">
+<article class="pub"><a href="https://manojitq.github.io/website/#publications">Tuning quantum chaos and entanglement in a collective spin system through Janus driving</a><p><b>Manojit Paramanik</b>, <b>Sayan Choudhury</b></p><p>Coming to arXiv, January 2027</p></article>
+</div>
+</div>
+<div class="yr">
+<h3 style="margin: 0; font-size: 36px; line-height: 1; font-stretch: 88%; color: var(--on)">2026</h3>
+<div class="pubs">
+<article class="pub"><a href="https://arxiv.org/abs/2605.30421">Topological phenomena protected by diabolical textures</a><p><b>Sayantan Mandal</b>, Neelima Pulletikurty, <b>Abhishodh Prakash</b></p><p>Physical Review Letters, accepted</p></article>
+<article class="pub"><a href="https://arxiv.org/abs/2612.30086">Quantum phase estimation with discrete time crystals and quasicrystals</a><p>Subhajit Podder, <b>Sk Anisur</b>, <b>Sayan Choudhury</b></p><p>arXiv:2612.30086</p></article>
+<article class="pub"><a href="https://arxiv.org/abs/2511.03613">Directional quantum walks of two bosons on the Hatano-Nelson lattice</a><p><b>Sk Anisur</b>, Kartik Singh, <b>Sayan Choudhury</b></p><p>Physical Review A 114, 043313</p></article>
+<article class="pub"><a href="https://arxiv.org/abs/2608.07672">Classical fractons with cosmological fixed points</a><p><b>Akash Singh</b>, Dileep Jatkar, Shivaji Sondhi, <b>Abhishodh Prakash</b></p><p>arXiv:2608.07672</p></article>
+<article class="pub"><a href="https://arxiv.org/abs/2603.04220">Non-equilibrium dynamics of the disordered Power of Two model</a><p><b>Kunal Singh</b>, <b>Sayan Choudhury</b></p><p>arXiv:2603.04220</p></article>
+<article class="pub"><a href="https://arxiv.org/abs/2603.14307">Discrete time crystal order in spin chains enabled by Floquet flat bands</a><p><b>Mahbub Rahaman</b>, Analabha Roy</p><p>Physical Review B 114, 034311</p></article>
+<article class="pub"><a href="https://arxiv.org/abs/2602.05994">Dissipation stabilizes Dicke time quasicrystals</a><p><b>Sk Anisur</b>, Shuva Mondal, Tanaya Ray, <b>Sayan Choudhury</b></p><p>arXiv:2602.05994</p></article>
+</div>
+</div>
+<div class="yr">
+<h3 style="margin: 0; font-size: 36px; line-height: 1; font-stretch: 88%; color: var(--on)">2025</h3>
+<div class="pubs">
+<article class="pub"><a href="https://arxiv.org/abs/2512.20603">Coexistence of inequivalent time-crystalline orders in a Floquet collective spin system</a><p><b>Shashank Mishra</b>, <b>Sayan Choudhury</b></p><p>arXiv:2512.20603</p></article>
+<article class="pub"><a href="https://arxiv.org/abs/2512.20614">Tunable flat bands and exceptional points in the non-Hermitian Creutz ladder</a><p><b>Debashish Dutta</b>, <b>Sayan Choudhury</b></p><p>arXiv:2512.20614</p></article>
+<article class="pub"><a href="https://www.mdpi.com/1099-4300/27/6/609">Quasi-discrete time crystals in the quasiperiodically driven Lipkin–Meshkov–Glick model</a><p><b>Sk Anisur</b>, W. Vincent Liu, <b>Sayan Choudhury</b></p><p>Entropy 27, 609</p></article>
+<article class="pub"><a href="https://arxiv.org/abs/2510.04326">Integrable Floquet time crystals in one dimension</a><p>Rahul Chandra, <b>Mahbub Rahaman</b>, Soumyabroto Majumder, Analabha Roy, Sujit Sarkar</p><p>arXiv:2510.04326</p></article>
+</div>
+</div>
+</div>
+</section>
+
+<section id="team" style="background: var(--pale); padding: clamp(36px, 3.5vw, 44px) 0">
+<div class="wrap">
+<div style="display: flex; flex-wrap: wrap; gap: 14px 32px; align-items: end; justify-content: space-between">
+<div><h2 style="margin: 0; font-size: clamp(34px, 5vw, 50px); line-height: 1.05; font-weight: 700; font-stretch: 88%">Team</h2>
+<p id="cnt" aria-live="polite" style="margin: 10px 0 0; color: var(--soft); min-height: 1.5em">Pick a topic, or point at someone, to see who shares it.</p></div>
+<input id="q" type="search" placeholder="Search a name or topic" aria-label="Search the team" class="chip" style="flex: 0 1 300px; cursor: text">
+</div>
+<div id="chips" style="display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0 34px">
+<button type="button" class="chip" aria-pressed="true" data-f=".">Everyone</button>
+<button type="button" class="chip" aria-pressed="false" data-f="time crystal|floquet|driven|freezing">Time crystals and driving</button>
+<button type="button" class="chip" aria-pressed="false" data-f="fracton|constrained|fragmentation">Fractons</button>
+<button type="button" class="chip" aria-pressed="false" data-f="chaos">Quantum chaos</button>
+<button type="button" class="chip" aria-pressed="false" data-f="topolog|gauge">Topology</button>
+<button type="button" class="chip" aria-pressed="false" data-f="dynamics|localization|thermal|non-equilibrium|dissipative">Dynamics and localization</button>
+<button type="button" class="chip" aria-pressed="false" data-f="metrology|computation|tensor|quantum walk">Quantum information</button>
+</div>
+<div id="wall">
+<div class="row a">
+<div class="grp two"><h3>Faculty</h3><div class="ppl">
+<div class="who"><span class="pic"><img src="abhishodh.jpg" alt="Dr. Abhishodh Prakash" width="320" height="320" loading="lazy" decoding="async"></span><div><h4>Dr. Abhishodh Prakash</h4><small>PhD, Stony Brook, USA</small><p>Phases and phase transitions in and out of equilibrium, topological families, defects and textures, Landau-incompatible criticality, symmetry-protected phases and charge pumps, fractons, thermalization and how it fails</p><a href="mailto:abhishodhprakash@hri.res.in">abhishodhprakash<wbr>@hri.res.in</a><a href="https://sites.google.com/view/abhishodh/home">Webpage</a></div></div>
+<div class="who"><span class="pic"><img src="sayan-2.jpg" alt="Dr. Sayan Choudhury" width="320" height="320" loading="lazy" decoding="async"></span><div><h4>Dr. Sayan Choudhury</h4><small>PhD, Cornell, USA</small><p>Periodically driven and non-equilibrium quantum systems, time crystals, quantum chaos and thermalization, new phases of ultracold atoms and quantum simulators, SU(N) systems, quantum metrology</p><a href="mailto:sayanchoudhury@hri.res.in">sayanchoudhury<wbr>@hri.res.in</a><a href="https://sites.google.com/cornell.edu/sayan/home">Webpage</a></div></div>
+</div></div>
+<div class="grp solo"><h3>Postdoctoral fellow</h3><div class="ppl">
+<div class="who"><span class="pic"><img src="mahbub.jpg" alt="Dr. Mahbub Rahaman" width="320" height="320" loading="lazy" decoding="async"></span><div><h4>Dr. Mahbub Rahaman</h4><small>PhD, University of Burdwan, India</small><p>Many-body localization, quantum scars, Hilbert-space fragmentation, Floquet systems, time crystals, topological phases, quantum metrology, neural-network methods</p><a href="mailto:mahbubrahaman@hri.res.in">mahbubrahaman<wbr>@hri.res.in</a><a href="https://rahmahi.github.io/">Webpage</a></div></div>
+</div></div>
+</div>
+<div class="grp five"><h3>Doctoral students</h3><div class="ppl">
+<div class="who"><span class="pic"><img src="shashank.jpg" alt="Shashank Mishra" width="320" height="320" loading="lazy" decoding="async"></span><div><h4>Shashank Mishra</h4><p>Many-body dynamics, Floquet systems, non-equilibrium phase transitions, quantum chaos and scrambling, open quantum systems</p><a href="mailto:shashankmishra@hri.res.in">shashankmishra<wbr>@hri.res.in</a></div></div>
+<div class="who"><span class="pic"><img src="debashish.jpg" alt="Debashish Dutta" width="320" height="320" loading="lazy" decoding="async"></span><div><h4>Debashish Dutta</h4><p>Non-Hermitian physics, quasi-probability distributions, quantum computation</p><a href="mailto:debashishdutta@hri.res.in">debashishdutta<wbr>@hri.res.in</a></div></div>
+<div class="who"><span class="pic"><img src="kunal.jpg" alt="Kunal Singh" width="320" height="320" loading="lazy" decoding="async"></span><div><h4>Kunal Singh</h4><p>Non-equilibrium dynamics of many-body systems, SU(N) Fermi–Hubbard systems</p><a href="mailto:kunalsingh@hri.res.in">kunalsingh<wbr>@hri.res.in</a></div></div>
+<div class="who"><span class="pic"><img src="anisur.jpg" alt="SK Anisur" width="320" height="320" loading="lazy" decoding="async"></span><div><h4>SK Anisur</h4><p>Discrete time crystals, quantum walks under Hermitian and non-Hermitian evolution</p><a href="mailto:skanisur@hri.res.in">skanisur<wbr>@hri.res.in</a></div></div>
+<div class="who"><span class="pic"><img src="jahid.jpg" alt="MD Jahid Akhtar Khan" width="320" height="320" loading="lazy" decoding="async"></span><div><h4>MD Jahid Akhtar Khan</h4><p>Strong correlations stabilized by spatial texture, topological textures in trivial gapped phases</p><a href="mailto:jahidakhtarkhan@hri.res.in">jahidakhtarkhan<wbr>@hri.res.in</a></div></div>
+<div class="who"><span class="pic"><img src="shobhit.jpg" alt="Shobhit Khajuria" width="320" height="320" loading="lazy" decoding="async"></span><div><h4>Shobhit Khajuria</h4><p>Tensor networks, topological families</p><a href="mailto:shobhitkhajuria@hri.res.in">shobhitkhajuria<wbr>@hri.res.in</a></div></div>
+<div class="who"><span class="pic"><img src="akash.jpg" alt="Akash Singh" width="320" height="320" loading="lazy" decoding="async"></span><div><h4>Akash Singh</h4><p>Fractons, constrained many-body systems</p><a href="mailto:akashsingh@hri.res.in">akashsingh<wbr>@hri.res.in</a></div></div>
+<div class="who"><span class="pic"><img src="faraaz.jpg" alt="Faraaz Ali" width="320" height="320" loading="lazy" decoding="async"></span><div><h4>Faraaz Ali</h4><p>Topological families, gauge theories</p><a href="mailto:faraazali@hri.res.in">faraazali<wbr>@hri.res.in</a></div></div>
+<div class="who"><span class="pic"><img src="priyadarshini.jpg" alt="Priyadarshini Jingyasha" width="320" height="320" loading="lazy" decoding="async"></span><div><h4>Priyadarshini Jingyasha</h4><p>Quantum chaos</p><a href="mailto:priyadarshinijingyasha@hri.res.in">priyadarshinijingyasha<wbr>@hri.res.in</a></div></div>
+<div class="who"><span class="pic"><img src="sathi.jpg" alt="Sathi Das" width="320" height="320" loading="lazy" decoding="async"></span><div><h4>Sathi Das</h4><p>Non-equilibrium dynamics, dynamical freezing, time crystals, dissipative systems</p><a href="mailto:sathidas@hri.res.in">sathidas<wbr>@hri.res.in</a></div></div>
+<div class="who"><span class="pic"><img src="suraj.jpg" alt="Suraj Kumar Singh" width="480" height="480" loading="lazy" decoding="async"></span><div><h4>Suraj Kumar Singh</h4><p>Deconfined quantum criticality, weak SPT phases, gauge theory and dualities</p><a href="mailto:surajkumarsingh@hri.res.in">surajkumarsingh<wbr>@hri.res.in</a></div></div>
+</div></div>
+<div class="row c">
+<div class="grp five"><h3>Master’s thesis students</h3><div class="ppl">
+<div class="who"><span class="pic"><img src="manojit.jpg" alt="Manojit Paramanik" width="320" height="320" loading="lazy" decoding="async"></span><div><h4>Manojit Paramanik</h4><p>Dissipative quantum chaos, thermalization, many-body localization on random regular graphs, chaos-enhanced quantum metrology</p><a href="mailto:manojitparamanik@hri.res.in">manojitparamanik<wbr>@hri.res.in</a><a href="https://manojitq.github.io/website/">Webpage</a></div></div>
+<div class="who"><span class="pic"><img src="ninad.jpg" alt="Ninad Padur Aithal" width="320" height="320" loading="lazy" decoding="async"></span><div><h4>Ninad Padur Aithal</h4><p>Fractons, cosmological attractors</p><a href="mailto:ninadpaithal@hri.res.in">ninadpaithal<wbr>@hri.res.in</a></div></div>
+<div class="who"><span class="pic"><img src="sanika.jpg" alt="Sanika Bhalchandra Peshkar" width="320" height="320" loading="lazy" decoding="async"></span><div><h4>Sanika Bhalchandra Peshkar</h4><p>Fracton systems, non-equilibrium statistical mechanics</p></div></div>
+<div class="who"><span class="pic"><img src="srividya.jpg" alt="Srividya N Vaidya" width="320" height="320" loading="lazy" decoding="async"></span><div><h4>Srividya N Vaidya</h4><p>Condensed matter and many-body systems</p></div></div>
+</div></div>
+</div>
+<div class="row a">
+<div class="grp solo past"><h3>Past member</h3><div class="ppl">
+<div class="who"><span class="pic"><img src="sayantan.jpg" alt="Sayantan Mandal" width="320" height="320" loading="lazy" decoding="async"></span><div><h4>Sayantan Mandal</h4><small>Now PhD student (2026–), UT Dallas, USA</small><p>Moiré materials</p></div></div>
+</div></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="activities" style="position: relative; isolation: isolate; overflow: hidden; border-top: 14px solid var(--d); background: var(--cr); color: var(--ink); padding: clamp(36px, 3.5vw, 44px) 0">
+<canvas id="flies" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1"></canvas>
+<div class="wrap">
+<h2 style="margin: 0 0 20px; font-size: clamp(34px, 5vw, 50px); line-height: 1.05; font-weight: 700; font-stretch: 88%">Activities</h2>
+<div class="went">
+<div>
+<h3 style="margin: 0 0 6px; font-size: 21px; line-height: 1.2">Non-equilibrium Correlated Systems</h3>
+<p style="margin: 0 0 8px; font-size: 44px; line-height: 1; font-weight: 700; font-stretch: 88%">23–27 March 2027</p>
+<p style="margin: 0 0 40px; font-size: 18px">Our group will be organizing this conference.</p>
+<h3 style="margin: 0 0 6px; font-size: 21px; line-height: 1.2">QMNSP group meeting</h3>
+<p style="margin: 0 0 8px; font-size: 44px; line-height: 1; font-weight: 700; font-stretch: 88%">Thursdays, 18:00</p>
+<p style="margin: 0 0 14px; font-size: 18px">Every week, venue 213, HRI.</p>
+<a href="https://docs.google.com/spreadsheets/d/189S4rV-RhVqvIRdH4OskQ-rXKMZDQen5Bdm_ICyicRY/edit?gid=1927187756#gid=1927187756" style="display: inline-block; padding: 10px 20px; border-radius: 4px; background: var(--ac); color: var(--act); font-weight: 600; text-decoration: none">See the schedule</a>
+</div>
+<div>
+<h3 style="margin: 0 0 12px; font-size: 21px; line-height: 1.2">Our students at schools and conferences</h3>
+<article class="ev"><h4><span><a href="https://research.iitmandi.ac.in/quantumpeeks2026/">Quantum Peeks 2026</a>, IIT Mandi</span><span>14–18 November 2026</span></h4><p><b>Debashish Dutta</b>, poster: “Tunable flat bands and exceptional points in the non-Hermitian Creutz ladder”. <b class="won">Best Poster</b></p><p><b>Shashank Mishra</b>, poster: “Stable orbits, unequal entanglement”</p></article>
+<article class="ev"><h4><span><a href="https://sites.google.com/view/yimqcmt2026/home">Young Investigators Meet on Quantum Condensed Matter Theory</a>, SINP Kolkata</span><span>23–27 November 2026</span></h4><p><b>MD Jahid Akhtar Khan</b>, poster: “Stabilizing critical gapless phases through spatial textures”. <b class="won">Best Poster and Best Flash Talk</b></p><p><b>Sathi Das</b>, poster: “Transition out of dynamical freezing in TFIM”</p></article>
+<article class="ev"><h4><span><a href="https://www.icts.res.in/discussion-meeting/PCCCQA">Phases, Caustics and Chaos: Classical and Quantum Aspects</a>, ICTS Bengaluru</span><span>12–16 October 2026</span></h4><p><b>Manojit Paramanik</b>, poster: “Janus kicked top: a systematic route to control chaos and a testbed for quantum metrology”</p></article>
+<article class="ev"><h4><span><a href="https://jnu.ac.in/QMAT2026/">QMAT 2026</a>, JNU, New Delhi</span><span>5–8 July 2026</span></h4><p><b>Shashank Mishra</b>, contributed talk: “Coexistence of inequivalent time-crystalline orders in a Floquet collective spin system”</p><p><b>MD Jahid Akhtar Khan</b>, poster: “Spontaneous symmetry breaking without microscopic symmetry”</p></article>
+<article class="ev"><h4><span><a href="https://sites.google.com/view/nonlocalcorrelationsquantumsys/homepage">Winter School on Non-local Correlations in Quantum Technology</a>, TIFR Mumbai</span><span>9–20 February 2026</span></h4><p><b>Debashish Dutta</b>, <b>SK Anisur</b>, <b>MD Jahid Akhtar Khan</b>, <b>Manojit Paramanik</b></p></article>
+</div>
+</div>
+</div>
+</section>
+
+<footer id="foot" class="lt" style="position: relative; isolation: isolate; overflow: hidden; background: var(--d); color: var(--dt); font-size: 15px; line-height: 1.45">
+<canvas id="tail" role="img" title="Drag to turn" aria-label="Phase portrait of the kicked top, which you can drag to turn: smooth nested loops surrounded by scattered chaotic dots"></canvas>
+<div class="wrap" id="who">
+<div style="max-width: 560px">
+<p style="margin: 0 0 4px; font-size: 22px; line-height: 1.2; font-weight: 700; color: #ffffff">QMNSP group</p>
+<p style="margin: 0; font-size: 17px"><a href="http://www.hri.res.in/">Harish-Chandra Research Institute</a>, Prayagraj, India</p>
+</div>
+</div>
+<p id="care" style="margin: 0; border-top: 1px solid var(--dl); background: var(--d); padding: 8px 16px; text-align: center">© <span id="year">2026</span> QMNSP. Website maintained by <b style="color: #ffffff">Manojit Paramanik</b> and <b style="color: #ffffff">Suraj Kumar Singh</b>.</p>
+</footer>
+</div>
+<script>
+// Everything below draws on the canvases already in the page. No text or layout is made here except live readouts.
+function boot(root, look) {
+let dead=false;const $=i=>root.querySelector('#'+i);const hue=k=>getComputedStyle(root).getPropertyValue('--'+k).trim(),nums=k=>{const h=hue(k);return[1,3,5].map(i=>parseInt(h.slice(i,i+2),16))},H1=nums('h'),H2=nums('h2'),HB=nums('hb'),HD=nums('d');
+// ---- research figures: each one recalculates a model from a paper by the group, live in the browser
+const LOOKS={
+Magma:{bg:'#1b0d2b',fg:'#fff3ea',dim:'#76608f',a:'#ff7a59',b:'#cbb0ff',hot:'#ffd98a',ramp:['#1b0d2b','#5a1a6b','#b5366f','#f9795d','#ffe9b8']},
+Paper:{bg:'#eef1f6',fg:'#141b34',dim:'#9da9c2',a:'#2b4bd8',b:'#d9431f',hot:'#d9431f',ramp:['#eef1f6','#b5c4f0','#5f7fe6','#2740a8','#0e1640']},
+Viridis:{bg:'#2b0b3f',fg:'#f4fbe9',dim:'#78608f',a:'#35c2aa',b:'#fde04a',hot:'#fde04a',ramp:['#2b0b3f','#3b4f8c','#21918c','#5ec962','#fde725']},
+HRI:{bg:'#10174a',fg:'#ffffff',dim:'#6f7bc4',a:'#ff9a45',b:'#a9baff',hot:'#ffe3b8',ramp:['#10174a','#3a3f9e','#a04d92','#ff8f3f','#fff0cf']},
+Rose:{bg:'#4a0d1f',fg:'#fdeef2',dim:'#9c5a70',a:'#f6bccb',b:'#ffd23f',hot:'#ffd23f',ramp:['#4a0d1f','#8f1537','#d9365e','#f6a6b8','#fff2c9']}};
+const C=LOOKS[look]||LOOKS.Magma,sims=[],rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),RAMP=C.ramp.map(rgb),veil=(h,a)=>`rgba(${rgb(h)},${a})`;
+const fig=(n,make)=>{const c=$('f'+n),x=c.getContext('2d'),bar=$('s'+n),out=$('o'+n),s=make(),o={c,seen:false,
+ step(){s.step(o)},draw(){const w=c.clientWidth,h=c.clientHeight,r=Math.min(2,devicePixelRatio||1);if(!w)return;if(c.width!==Math.round(w*r)||c.height!==Math.round(h*r)){c.width=Math.round(w*r);c.height=Math.round(h*r)}x.setTransform(r,0,0,r,0,0);x.font='600 14px "Anek Latin",sans-serif';s.draw(x,w,h);out.textContent=s.read()},bar};
+ bar.value=s.start;bar.style.accentColor=C.a;s.set(s.start);bar.oninput=()=>{s.set(+bar.value);if(!play)for(let i=0;i<500;i++)s.step(o);o.draw()};sims.push(o);return o};
+const line=(x,p,col,wd=2.5)=>{x.strokeStyle=col;x.lineWidth=wd;x.lineJoin='round';x.beginPath();p.forEach(([a,b],i)=>i?x.lineTo(a,b):x.moveTo(a,b));x.stroke()};
+const words=(x,t,a,b,col,al='left')=>{x.fillStyle=col;x.textAlign=al;x.fillText(t,a,b)};
+const ball=(x,a,b,r,col)=>{x.fillStyle=col;x.beginPath();x.arc(a,b,r,0,7);x.fill()};
+const sheet=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c};
+const ramp=(stops,v)=>{v=Math.max(0,Math.min(1,v))*(stops.length-1);const i=Math.min(stops.length-2,v|0),f=v-i;return stops[i].map((a,k)=>a+(stops[i+1][k]-a)*f)};
+// 1. Mishra & Choudhury: infinite-range spins in two halves, each half with its own kick (mean-field map, Eq. A.3, J = 0.5).
+// Towers: where each half's spin points after every kick (y-z plane), one layer per kick. Map: how far two nearly equal starts drift apart
+fig(1,()=>{const J=.5,T=6.283185307,Q=300,L=1400,G=66,top=.55,SEE=21;let h=[.5,.17],O=[],n=[0,0],t=0,turn=.5,held=230,stop=0,grab=null,first=true,cells=[],done=0,img=null,pen=null,box=[0,0,1];
+ const tour=[[.5,.17],[.5,.11],[.16,.153],[.3,.2],[.5,.09],[.5,.5],[.5,.03]];
+ const kick=(m,a,b)=>{const f=4*J*(m[2]+m[5]),c=Math.cos(f),s=Math.sin(f);for(let i=0;i<2;i++){const g=T*(i?b:a),C2=Math.cos(g),S2=Math.sin(g),k=3*i,X=m[k]*c-m[k+1]*s,Y=m[k]*s+m[k+1]*c,z=m[k+2];m[k]=X;m[k+1]=Y*C2+z*S2;m[k+2]=z*C2-Y*S2}};
+ const beat=i=>{const s=[];let a=0,v=0;for(let k=Q;k<Q+1000;k++){s.push(O[k][3*i+2]);a+=O[k][3*i+2]/1000}for(const q of s)v+=(q-a)**2;if(v<10)return 1;for(let p=2;p<=18;p++){let e=0;for(let k=0;k<1000-p;k++)e+=(s[k+p]-s[k])**2;if(e<.1*v)return p}return 0};
+ const drift=(a,b,p)=>{const m=[0,0,.5,0,0,.5],e=.001,q=[e*Math.cos(p),e*Math.sin(p),.499999,e*Math.cos(2.4*p+1),e*Math.sin(2.4*p+1),.499999];let s=0;for(let k=0;k<700;k++){kick(m,a,b);kick(q,a,b);if(k>=300){let r=0;for(let i=0;i<6;i++)r+=(m[i]-q[i])**2;s+=Math.sqrt(r/2)}}return s/400};
+ const run=()=>{const m=[.001*Math.cos(1),.001*Math.sin(1),.499999,.001*Math.cos(4),.001*Math.sin(4),.499999];O=[];for(let k=0;k<L;k++){O.push(m.slice());kick(m,h[0],h[1])}n=[beat(0),beat(1)]};
+ // the map fills in coarse to fine, a few milliseconds per frame
+ for(let j=0;j<G;j++)for(let i=0;i<G;i++){const z=i%6===0&&j%6===0?6:i%3===0&&j%3===0?3:1;cells.push([i,j,z])}cells.sort((a,b)=>b[2]-a[2]);
+ const fillMap=ms=>{if(!img){img=sheet(G,G);pen=img.getContext('2d');pen.fillStyle=C.bg;pen.fillRect(0,0,G,G)}const e=performance.now();while(done<cells.length&&performance.now()-e<ms){const[i,j,z]=cells[done++],a=(i+.5)/G*top,b=(j+.5)/G*top,v=(drift(a,b,1+done%7)+drift(a,b,4+done%5))/2/.7071,c=ramp(RAMP,.1+.85*Math.min(1,v));pen.fillStyle=`rgb(${c.map(Math.round)})`;pen.fillRect(i,G-j-z,z,z)}};
+ const el=$('f1');el.style.cursor='grab';el.style.touchAction='pan-y';const at=e=>{const b=el.getBoundingClientRect(),k=el.clientWidth/b.width;return[(e.clientX-b.left)*k,(e.clientY-b.top)*k]},pick=([a,b])=>{h=[(a-box[0])/box[2],1-(b-box[1])/box[2]].map(v=>Math.round(Math.max(.01,Math.min(1,v))*top*1000)/1000);h=h.map(v=>Math.min(.5,v));$('s1').value=h[1]*1000;stop=1500;run();if(!play)sims.find(q=>q.c===el).draw();$('o1').textContent=h[1].toFixed(3)+' turn'};
+ el.onpointerdown=e=>{const p=at(e);el.setPointerCapture(e.pointerId);grab=p[0]>box[0]-8?'map':p;if(grab==='map')pick(p)};el.onpointermove=e=>{const p=at(e);if(!grab){el.style.cursor=p[0]>box[0]-8?'crosshair':'grab';return}if(grab==='map')pick(p);else{turn+=(p[0]-grab[0])*.012;grab=p;if(!play)sims.find(q=>q.c===el).draw()}};el.onpointerup=el.onpointercancel=()=>{grab=null};
+ return{start:170,set(v){h=[first?.5:h[0],v/1000];if(!first)stop=1500;first=false;run()},read:()=>h[1].toFixed(3)+' turn',beats:()=>n,go(a,b){h=[a,b];stop=1e9;run()},
+ step(o){fillMap(play?8:3);if(!play)return;t=(t+.05)%840;if(!Array.isArray(grab))turn+=.006;if(stop>0){stop--;return}if(--held<0){held=230;tour.push(tour.shift());h=tour[0].slice();run();o.bar.value=h[1]*1000}},
+ draw(x,w,H){x.fillStyle=C.bg;x.fillRect(0,0,w,H);const ct=Math.cos(turn),st=Math.sin(turn),R=w*.092,y0=H*.8,dy=(H*.62)/SEE,k0=Math.floor(t);
+  [[0,w*.155,C.a,'Half A'],[1,w*.425,C.b,'Half B']].forEach(([i,cx,col,name])=>{const p=n[i],put=k=>{const m=O[k+Q],a=2*m[3*i+1],b=2*m[3*i+2],u=a*ct-b*st,v=a*st+b*ct;return[cx+u*R,y0-(k-t)*dy+v*R*.34,v]},P=[];for(let k=k0;k<=k0+SEE+20;k++)P.push(put(k));x.save();x.beginPath();x.rect(cx-w*.135,H*.105,w*.27,H*.76);x.clip();
+   line(x,P,veil(col,p?.22:.4),1);if(p)for(let j=0;j+p<P.length;j++){const lead=p>1&&(j+k0)%p===0;line(x,[P[j],P[j+p]],lead?C.fg:veil(col,.35+.3*(P[j][2]+1)/2),lead?2.2:1.5)}
+   P.map((q,j)=>[q,j]).sort((a,b)=>a[0][2]-b[0][2]).forEach(([q,j])=>{const lead=p>1&&(j+k0)%p===0;ball(x,q[0],q[1],(lead?4:3)+q[2]*.9,lead?C.fg:col)});x.restore();
+   x.fillStyle=C.bg;x.fillRect(cx-w*.135,0,w*.27,H*.105);words(x,name,cx,17,col,'center');words(x,p===1?'every kick':p?`every ${p} kicks`:'no fixed beat',cx,H-11,C.fg,'center')});
+  const S=Math.min(w*.32,H*.6),mx=w-12-S,my=H*.105;box=[mx,my,S];if(img){x.imageSmoothingEnabled=true;x.drawImage(img,mx,my,S,S)}x.strokeStyle=C.dim;x.lineWidth=1;x.strokeRect(mx,my,S,S);const px=mx+h[0]/top*S,py=my+S-h[1]/top*S;x.setLineDash([3,4]);line(x,[[mx,py],[px,py],[px,my+S]],C.fg,1);x.setLineDash([]);ball(x,px,py,6.5,C.bg);ball(x,px,py,4.8,C.fg);
+  words(x,'kick on A →',mx+S/2,my+S+17,C.fg,'center');x.save();x.translate(mx-7,my+S/2);x.rotate(-Math.PI/2);words(x,'kick on B →',0,0,C.fg,'center');x.restore();const ky=H-11,g=[['order',.1],['chaos',.95]];let kx=mx;for(const[a,v]of g){x.fillStyle=`rgb(${ramp(RAMP,v).map(Math.round)})`;x.fillRect(kx,ky-10,11,11);x.strokeStyle=C.dim;x.strokeRect(kx,ky-10,11,11);words(x,a,kx+16,ky,C.fg);kx+=S*.52}}}});
+// 2. Paramanik & Choudhury: Janus driving of one large spin in two parts (kappa = 4). Each point of the globe is a starting
+// direction; a second copy has part II nudged by 1e-4. Colour: how soon part I of the two copies separates. Curves: the paper's data, 100 spins
+fig(2,()=>{const W=300,H=150,N=W*H,k=4,b1=16*Math.PI/17,b2=8*Math.PI/17,c1=Math.cos(b1),s1=Math.sin(b1),c2=Math.cos(b2),s2=Math.sin(b2),MAX=900,S=new Float32Array(N*12),when=new Int16Array(N),live=new Int32Array(N),area=[];
+ const bits=[2.795,3.9053,4.4579,4.8367,5.2954,5.6566,5.9471,6.2789,6.7658,7.1136,7.4436,7.7583,7.9896,8.128,8.1653,8.2804,8.377,8.3535,8.316,8.1878,8.0421,7.7948,7.5212,7.0826,6.4005,4.8747].map((v,i)=>[i*.04,v]),good=[[0,.2266],[.06,.1719],[.1,.168],[.16,.1523],[.2,.1758],[.26,.2188],[.3,.25],[.36,.2852],[.4,.2773],[.46,.2813],[.5,.3164],[.56,.4531],[.6,.6055],[.66,.7539],[.7,.8281],[.76,.9023],[.8,.9805],[.86,.9648],[.9,.9883],[.94,.957],[1,.875]];
+ const val=(d,f)=>{let i=0;while(i<d.length-2&&d[i+1][0]<f)i++;const[a,b]=[d[i],d[i+1]];return a[1]+(b[1]-a[1])*Math.max(0,Math.min(1,(f-a[0])/(b[0]-a[0])))};
+ let f=.2,n=0,m=0,share=0,turn=.6,tilt=.42,grab=null,tex=new Uint8Array(N*3),pix=null,ball2=null,key='',tot=0;for(let j=0;j<H;j++){area[j]=Math.sin((j+.5)/H*Math.PI);tot+=area[j]*W}
+ const paintCell=(i,v)=>{const c=ramp(RAMP,v);tex[3*i]=c[0];tex[3*i+1]=c[1];tex[3*i+2]=c[2]};
+ const kick=()=>{n++;let q=0;for(let u=0;u<m;u++){const i=live[u];let p=i*12;for(let e=0;e<2;e++,p+=6){const X=S[p]*c1+S[p+2]*s1,Z=S[p+2]*c1-S[p]*s1,Y=S[p+1],x=S[p+3]*c2+S[p+5]*s2,z=S[p+5]*c2-S[p+3]*s2,y=S[p+4],a=k*((1-f)*Z+f*z),c=Math.cos(a),s=Math.sin(a);S[p]=X*c-Y*s;S[p+1]=X*s+Y*c;S[p+2]=Z;S[p+3]=x*c-y*s;S[p+4]=x*s+y*c;S[p+5]=z}p=i*12;const a=S[p]-S[p+6],b=S[p+1]-S[p+7],c=S[p+2]-S[p+8];if((a*a+b*b+c*c)/2>.05){when[i]=n;share+=area[i/W|0]/tot;paintCell(i,.4+.6*Math.max(0,1-Math.log(Math.max(1,n/9))/Math.log(MAX/9)))}else live[q++]=i}m=q};
+ const el=$('f2');el.style.cursor='grab';el.style.touchAction='pan-y';el.onpointerdown=e=>{grab=[e.clientX,e.clientY];el.setPointerCapture(e.pointerId);el.style.cursor='grabbing'};el.onpointermove=e=>{if(!grab)return;turn-=(e.clientX-grab[0])*.011;tilt=Math.max(-1.3,Math.min(1.3,tilt+(e.clientY-grab[1])*.009));grab=[e.clientX,e.clientY];if(!play)sims[1].draw()};el.onpointerup=el.onpointercancel=()=>{grab=null;el.style.cursor='grab'};
+ return{start:20,set(v){f=v/100;n=0;m=N;share=0;for(let j=0,i=0;j<H;j++)for(let q=0;q<W;q++,i++){const t=(j+.5)/H*Math.PI,u=(q+.5)/W*6.283185307;for(let e=0;e<12;e+=3){const a=e===9?t+1e-4:t;S[i*12+e]=Math.sin(a)*Math.cos(u);S[i*12+e+1]=Math.sin(a)*Math.sin(u);S[i*12+e+2]=Math.cos(a)}live[i]=i;paintCell(i,.17)}for(let i=0;i<13;i++)kick()},
+ read:()=>Math.round(f*100)+'%',share:()=>share,step(){if(!grab)turn+=.006;if(n<MAX){const e=n<40?1:n<90?2:n<250?5:14;for(let i=0;i<e;i++)kick()}},
+ draw(x,w,h){x.fillStyle=C.bg;x.fillRect(0,0,w,h);const R=Math.min(h*.42,w*.265),cx=R+16,cy=h*.5,q=1.5,D=Math.ceil(2*R*q),id=D+'|'+tilt.toFixed(3);if(id!==key){key=id;pix=new Float32Array(D*D*3);const ct=Math.cos(tilt),st=Math.sin(tilt);for(let b=0,p=0;b<D;b++)for(let a=0;a<D;a++,p+=3){const X=(a+.5)/D*2-1,Y=1-(b+.5)/D*2,r2=X*X+Y*Y;if(r2>1){pix[p]=-1;continue}const Z=Math.sqrt(1-r2),up=Y*ct+Z*st,fr=Z*ct-Y*st;pix[p]=Math.min(H-1,Math.acos(Math.max(-1,Math.min(1,up)))/Math.PI*H|0);pix[p+1]=(Math.atan2(X,fr)/6.283185307+1)*W;pix[p+2]=.62+.38*Math.max(0,Z*.8+X*-.25+Y*.35)}if(!ball2||ball2.width!==D)ball2=sheet(D,D)}
+  const g=ball2.getContext('2d'),im=g.createImageData(D,D),o=((turn/6.283185307)%1+1)*W;for(let p=0,e=0;p<pix.length;p+=3,e+=4){if(pix[p]<0)continue;const i=3*(pix[p]*W+((pix[p+1]+o|0)%W)),l=pix[p+2];im.data[e]=tex[i]*l;im.data[e+1]=tex[i+1]*l;im.data[e+2]=tex[i+2]*l;im.data[e+3]=255}g.putImageData(im,0,0);x.imageSmoothingEnabled=true;x.drawImage(ball2,cx-R,cy-R,2*R,2*R);x.strokeStyle=C.a;x.lineWidth=1.6;x.beginPath();x.arc(cx,cy,R,0,7);x.stroke();
+  const L=cx+R+18,B=w-12,chart=(top,bot,d,lo,hi,col,name,txt,cap)=>{const X=t=>L+t*(B-L),Y=v=>bot-(v-lo)/(hi-lo)*(bot-top);line(x,[[L,bot],[B,bot]],C.dim,1);if(cap){x.setLineDash([3,4]);line(x,[[L,Y(cap)],[B,Y(cap)]],C.dim,1.4);x.setLineDash([])}line(x,d.map(([a,v])=>[X(a),Y(v)]),col,2.4);const v=val(d,f);x.strokeStyle=veil(C.fg,.35);x.lineWidth=1;x.beginPath();x.moveTo(X(f),bot);x.lineTo(X(f),Y(v));x.stroke();ball(x,X(f),Y(v),5,C.fg);x.font='600 13px "Anek Latin",sans-serif';words(x,name,L,top-9,C.fg);words(x,txt(v),B,top-9,col,'right')};
+  chart(h*.17,h*.44,bits,2,8.6,C.a,'Entanglement',v=>v.toFixed(1)+' bits',5.67);chart(h*.63,h*.9,good,0,1.02,C.b,'Good sensors',v=>Math.round(v*100)+'%');
+  x.font='600 14px "Anek Latin",sans-serif';const t=`${Math.round(share*100)}% chaotic`;x.fillStyle=veil(C.bg,.85);x.fillRect(5,h-28,x.measureText(t).width+12,23);words(x,t,11,h-11,C.fg)}}});
+// 3. Mandal, Pulletikurty & Prakash, Eqs. 1 and 4: Rice-Mele chain whose settings wind along its length, delta = cos, J = alpha + sin
+// (here three turns of 60 sites). Charge from the exact Green's function, levels by diagonalising, half filling
+fig(3,()=>{const K=3,L=60,N=K*L,T=6.283185307,lim=1.5,G=61,W=100;let al=0,ph=0,held=80,first=true,turn=.25,yaw=.55,grab=null,rho=new Float64Array(N/2),shown=new Float64Array(N/2),Q=0,levels=Array(G),made=0;
+ const chain=a=>{const d=new Float64Array(N),e=new Float64Array(N);for(let j=1;j<=N;j++){const s=j%2?-1:1;d[j-1]=s*(a+Math.sin(T*j/L));e[j-1]=j<N?(1-s*Math.cos(T*(j+.5)/L))/2:0}return[d,e]};
+ // eigenvalues of a symmetric tridiagonal matrix (implicit QL)
+ const eig=a=>{const[d,e]=chain(a),n=N;for(let l=0;l<n;l++)for(let it=0;it<80;it++){let m=l;for(;m<n-1;m++)if(Math.abs(e[m])<1e-13*(Math.abs(d[m])+Math.abs(d[m+1]))+1e-15)break;if(m===l)break;let g=(d[l+1]-d[l])/(2*e[l]),r=Math.hypot(g,1);g=d[m]-d[l]+e[l]/(g+(g>=0?r:-r));let s=1,c=1,p=0,i;for(i=m-1;i>=l;i--){const f=s*e[i],b=c*e[i];r=Math.hypot(f,g);e[i+1]=r;if(r===0){d[i+1]-=p;e[m]=0;break}s=f/r;c=g/r;g=d[i+1]-p;r=(d[i]-g)*s+2*c*b;p=s*r;d[i+1]=g+p;g=c*r-b}if(r===0&&i>=l)continue;d[l]-=p;e[l]=g;e[m]=0}return d.sort()};
+ // filled charge on each site: 1/2 + integral of Re G(iw) / pi, with G from left and right continued fractions
+ const fill=a=>{const[d,e]=chain(a),n=new Float64Array(N).fill(.5),A=new Float64Array(2*N),B=new Float64Array(2*N);for(let q=0;q<W;q++){const u=(q+.5)/W*10-6,w=Math.exp(u)*.8,dw=w*10/W;const go=(o,i,p,t)=>{let x=-d[i],y=w;if(p>=0){const r=o[2*p],s=o[2*p+1],m=r*r+s*s;x-=t*t*r/m;y+=t*t*s/m}o[2*i]=x;o[2*i+1]=y};for(let i=0;i<N;i++)go(A,i,i-1,i?e[i-1]:0);for(let i=N-1;i>=0;i--)go(B,i,i<N-1?i+1:-1,e[i]);for(let i=0;i<N;i++){const x=A[2*i]+B[2*i]+d[i],y=A[2*i+1]+B[2*i+1]-w;n[i]+=x/(x*x+y*y)*dw/Math.PI}}return n};
+ const solve=()=>{const n=fill(al);let s=0;for(let j=0;j<N;j++)s+=n[j]-.5;for(let i=0;i<N/2;i++){let a=0;for(let j=Math.max(0,2*i-14);j<=Math.min(N-1,2*i+15);j++)a+=(n[j]-.5)*Math.exp(-((j-2*i-.5)**2)/24)*2/Math.sqrt(24*Math.PI);rho[i]=a}Q=s};
+ const el=$('f3');el.style.cursor='grab';el.style.touchAction='pan-y';el.onpointerdown=e=>{grab=[e.clientX,e.clientY];el.setPointerCapture(e.pointerId);el.style.cursor='grabbing'};el.onpointermove=e=>{if(!grab)return;yaw=Math.max(-1.2,Math.min(1.2,yaw+(e.clientX-grab[0])*.008));turn+=(e.clientY-grab[1])*.012;grab=[e.clientX,e.clientY];if(!play)sims.find(q=>q.c===el).draw()};el.onpointerup=el.onpointercancel=()=>{grab=null;el.style.cursor='grab'};
+ return{start:0,eig,fill,set(v){al=v/100;ph=Math.asin(Math.max(-1,Math.min(1,al/lim)));held=first?80:600;first=false;solve()},read:()=>al.toFixed(2),charge:()=>Q,
+ step(o){for(let q=0;q<2&&made<G;q++){levels[made]=eig(-lim+2*lim*made/(G-1));made++}for(let i=0;i<N/2;i++)shown[i]+=(rho[i]-shown[i])*.25;if(!grab&&play)turn+=.006;if(!play)return;if(held>0){held--;return}ph+=.011;al=lim*Math.sin(ph);o.bar.value=Math.round(al*100);solve()},
+ draw(x,w,h){x.fillStyle=C.bg;x.fillRect(0,0,w,h);const cx=w/2,cy=h*.36,H=w*.43,R=h*.132,ct=Math.cos(turn),st=Math.sin(turn),cw=Math.cos(yaw),sw=Math.sin(yaw),put=(t,a,b)=>{const u=a*ct-b*st,v=a*st+b*ct,X=t*H*cw+v*R*sw,Z=v*R*cw-t*H*sw,f=1/(1-Z/(w*2.2));return[cx+X*f,cy-u*R*f,Z,f]},M=N/2,P=[],S=[];
+  for(let i=0;i<M;i++){const s=(2*i+1.5)/N,a=T*K*s;P.push(put(s*2-1,al+Math.sin(a),Math.cos(a)));S.push(put(s*2-1,0,0))}
+  const out=Math.abs(al)>1,axis=()=>{line(x,[put(-1.06,0,0),put(1.06,0,0)],C.fg,2.6)},stairs=back=>{for(let i=0;i<M;i++){const b=P[i][2]<S[i][2];if(b!==back)continue;line(x,[S[i],P[i]],veil(C.b,back?.28:.5),1.4);if(i<M-1)line(x,[P[i],P[i+1]],veil(C.b,back?.55:1),back?1.8:2.8);const q=shown[i];if(Math.abs(q)>.004){const r=Math.min(12,1.2+Math.sqrt(Math.abs(q))*19)*P[i][3];if(q>0){ball(x,P[i][0],P[i][1],r*1.7,veil(C.a,.14));ball(x,P[i][0],P[i][1],r,C.a)}else{ball(x,P[i][0],P[i][1],r,C.bg);x.strokeStyle=C.a;x.lineWidth=1.4;x.stroke()}}}};stairs(true);axis();stairs(false);
+  const top=h*.71,bot=h-9,l=12,r=w-12,Xa=a=>l+(a+lim)/(2*lim)*(r-l),Y=e=>(top+bot)/2-e/1.25*(bot-top)/2;x.save();x.beginPath();x.rect(l,top,r-l,bot-top);x.clip();for(let k=N/2-14;k<N/2+14+K;k++){const p=[];for(let g=0;g<made;g++)p.push([Xa(-lim+2*lim*g/(G-1)),Y(levels[g][k])]);if(p.length>1)line(x,p,k>=N/2&&k<N/2+K?C.a:C.dim,k>=N/2&&k<N/2+K?1.8:1)}x.setLineDash([3,4]);line(x,[[l,Y(0)],[r,Y(0)]],veil(C.fg,.45),1);x.setLineDash([]);x.restore();
+  line(x,[[Xa(al),top-4],[Xa(al),bot+4]],C.fg,1.6);ball(x,Xa(al),top-4,4,C.fg);const say=(t,a,b,al2)=>{const m=x.measureText(t).width;x.fillStyle=veil(C.bg,.8);x.fillRect(al2==='right'?a-m-4:a-4,b-14,m+8,19);words(x,t,a,b,C.fg,al2)};say('energy levels',12,top-8);say('Trapped charge: '+Math.abs(Math.round(Q)),w-12,20,'right');say('Straight line: no gap',12,20)}}});
+// 4. Singh, Jatkar, Sondhi & Prakash: fractons with H = sum of |x_i - x_j| / |p_i - p_j|^2 (alpha = -2, beta = 1), in three dimensions.
+// Each line is one fracton's path; time runs along the axis. Both directions are solved outward from the Janus point (smallest size)
+fig(4,()=>{const N=90,M=6*N,T=40,Q=64,k5=[[.2],[3/40,9/40],[44/45,-56/15,32/9],[19372/6561,-25360/2187,64448/6561,-212/729],[9017/3168,-355/33,46732/5247,49/176,-5103/18656],[35/384,0,500/1113,125/192,-2187/6784,11/84]],er=[71/57600,0,-71/16695,71/1920,-17253/339200,22/525,-1/40];
+ const rate=z=>{const d=new Float64Array(M),n=3*N;for(let i=0;i<n;i+=3)for(let j=0;j<i;j+=3){const a=z[i]-z[j],b=z[i+1]-z[j+1],c=z[i+2]-z[j+2],u=z[n+i]-z[n+j],v=z[n+i+1]-z[n+j+1],w=z[n+i+2]-z[n+j+2],r=Math.sqrt(a*a+b*b+c*c)+1e-12,q=1/(u*u+v*v+w*w+1e-300),f=-2*r*q*q/N,g=-q/(r*N);d[i]+=f*u;d[j]-=f*u;d[i+1]+=f*v;d[j+1]-=f*v;d[i+2]+=f*w;d[j+2]-=f*w;d[n+i]+=g*a;d[n+j]-=g*a;d[n+i+1]+=g*b;d[n+j+1]-=g*b;d[n+i+2]+=g*c;d[n+j+2]-=g*c}return d};
+ const size=z=>{let r=0;for(let i=0;i<3*N;i++)r+=z[i]*z[i];return Math.sqrt(r/N)};
+ const solve=(z,sg)=>{const out=[];let t=0,h=1e-3,k=[rate(z)],n=0;while(n++<4000){out.push([t,z,k[0]]);if(t>1010)break;for(let tries=0;tries<40;tries++){let y;for(let s=0;s<6;s++){y=new Float64Array(M);const c=k5[s];for(let i=0;i<M;i++){let a=0;for(let q=0;q<=s;q++)a+=c[q]*k[q][i];y[i]=z[i]+sg*h*a}k[s+1]=rate(y)}let e=0;for(let i=0;i<M;i++){let a=0;for(let q=0;q<7;q++)a+=er[q]*k[q][i];e=Math.max(e,Math.abs(a))}e*=h/1e-4;const g=Math.min(4,Math.max(.2,.9*Math.pow(e+1e-9,-.2)));if(e<=1){t+=h;z=y;k=[k[6]];h*=g;break}h*=g}}return out};
+ // positions at time t between two steps (cubic, using the velocities)
+ const at=(o,t,sg)=>{let a=0,b=o.length-1;while(b-a>1){const m=(a+b)>>1;o[m][0]<=t?a=m:b=m}const[t0,p,v]=o[a],[t1,q,w]=o[b],h=t1-t0,s=(t-t0)/h,s2=s*s,s3=s2*s,z=new Float64Array(3*N);for(let i=0;i<3*N;i++)z[i]=(2*s3-3*s2+1)*p[i]+(s3-2*s2+s)*h*sg*v[i]+(3*s2-2*s3)*q[i]+(s3-s2)*h*sg*w[i];return z};
+ // fractons count as bound if they are still together at t = 1000, long after the part shown (t = 40)
+ let sides,pairs,sizes,E,s=.62,held=70,turn=.5,yaw=.5,grab=null,first=true;const X=i=>(i/Q)**1.35;
+ const make=()=>{const z=new Float64Array(M);for(let i=0;i<M;i++)z[i]=Math.sqrt(-2*Math.log(1-Math.random()))*Math.cos(6.283185307*Math.random());for(let h=0;h<2;h++)for(let c=0;c<3;c++){let m=0;for(let i=0;i<N;i++)m+=z[h*3*N+3*i+c]/N;for(let i=0;i<N;i++)z[h*3*N+3*i+c]-=m}
+  const f=solve(z,1),b=solve(z,-1);let best=[size(z),0,1];for(const[o,g]of[[f,1],[b,-1]])for(let t=.02;t<4;t+=.02){const r=size(at(o,t,g));if(r<best[0])best=[r,t,g]}const tj=best[1]*best[2],get=t=>t>=0?at(f,t,1):at(b,-t,-1);
+  sides=[-1,1].map(g=>{const o=[];for(let i=0;i<=Q;i++)o.push(get(tj+g*T*X(i)));return o});sizes=sides.map(o=>o.map(size));E=Math.max(sizes[0][Q],sizes[1][Q]);
+  pairs=[[b,-1],[f,1]].map(([o,g])=>{const l=new Set(),Z4=[300,400,800,1000].map(t=>at(o,t,g)),B=Z4[3],r=.06*Array.from({length:N},(_,i)=>Math.hypot(B[3*i],B[3*i+1],B[3*i+2])).sort((p,q)=>p-q)[N>>1],gap=(z,i,j)=>Math.hypot(z[3*i]-z[3*j],z[3*i+1]-z[3*j+1],z[3*i+2]-z[3*j+2]);const up=Array.from({length:N},(_,i)=>i),top=i=>up[i]===i?i:top(up[i]);for(let i=0;i<N;i++)for(let j=0;j<i;j++){if(gap(B,i,j)<r&&Math.max(gap(Z4[2],i,j),gap(B,i,j))<1.4*Math.max(gap(Z4[0],i,j),gap(Z4[1],i,j))){l.add(i);l.add(j);up[top(i)]=top(j)}}const n=new Set([...l].map(top)).size;return{l,n,big:l.size>2*n}})};make();
+ const el=$('f4');el.style.cursor='grab';el.style.touchAction='pan-y';el.onpointerdown=e=>{grab=[e.clientX,e.clientY];el.setPointerCapture(e.pointerId);el.style.cursor='grabbing'};el.onpointermove=e=>{if(!grab)return;yaw=Math.max(-1.25,Math.min(1.25,yaw+(e.clientX-grab[0])*.008));turn+=(e.clientY-grab[1])*.012;grab=[e.clientX,e.clientY];if(!play)sims.find(q=>q.c===el).draw()};el.onpointerup=el.onpointercancel=()=>{grab=null;el.style.cursor='grab'};
+ return{start:62,set(v){s=v/100;held=first?70:600;first=false},info:()=>({sizes,pairs,X,T,Q}),read:()=>{const i=Math.round(s*Q),r=(sizes[0][i]/sizes[0][0]+sizes[1][i]/sizes[1][0])/2;return i?(r<10?r.toFixed(1):Math.round(r))+'× wider':'Janus point'},
+ step(o){if(!grab)turn+=.007;if(held>0){held--;return}s+=.0045;if(s>1.25){s=0;make()}o.bar.value=Math.round(Math.min(1,s)*100)},
+ draw(x,w,h){x.fillStyle=C.bg;x.fillRect(0,0,w,h);const cx=w/2,cy=h*.49,L=w*.41,R=h*.275/E,ct=Math.cos(turn),st=Math.sin(turn),cw=Math.cos(yaw),sw=Math.sin(yaw),now=Math.min(1,s)*Q,put=(t,a,b)=>{const u=a*ct-b*st,v=a*st+b*ct,X3=t*L*cw+v*R*sw,Z=v*R*cw-t*L*sw,f=1/(1-Z/(w*2.8));return[cx+X3*f,cy-u*R*f,Z]};
+  const ring=(g,q,col,wd)=>{const i=Math.min(Q-1,q|0),f=q-i,r=1.3*(sizes[g][i]+(sizes[g][i+1]-sizes[g][i])*f),p=[];for(let e=0;e<=48;e++){const a=e/48*6.2832;p.push(put((g?1:-1)*(X(i)+(X(i+1)-X(i))*f),r*Math.cos(a),r*Math.sin(a)))}line(x,p,col,wd);return p};
+  for(const g of yaw>0?[1,0]:[0,1]){const o=sides[g],sg=g?1:-1,col=g?C.a:C.b,cut=Math.min(Q,Math.ceil(now)),P=[];for(let i=0;i<=Q;i++){const r=[];for(let n=0;n<N;n++)r.push(put(sg*X(i),o[i][3*n+1],o[i][3*n+2]));P.push(r)}
+   for(const[a,b,al]of[[cut,Q,.13],[0,cut,1]])for(let d=0;d<3;d++){x.strokeStyle=veil(col,al<1?al:[.2,.42,.8][d]);x.lineWidth=al<1?.8:[.8,1,1.3][d];x.beginPath();for(let n=0;n<N;n++){if(pairs[g].l.has(n)&&al===1)continue;const k=n%3;if(k!==d)continue;x.moveTo(P[a][n][0],P[a][n][1]);for(let i=a+1;i<=b;i++)x.lineTo(P[i][n][0],P[i][n][1])}x.stroke()}
+   ring(g,now,veil(C.fg,.5),1.2);for(let n=0;n<N;n++){const i=Math.min(Q-1,now|0),f=now-i,A=P[i][n],B=P[i+1][n],hot=pairs[g].l.has(n);if(hot){x.strokeStyle=C.fg;x.lineWidth=2.2;x.beginPath();x.moveTo(P[0][n][0],P[0][n][1]);for(let q=1;q<=i;q++)x.lineTo(P[q][n][0],P[q][n][1]);x.lineTo(A[0]+(B[0]-A[0])*f,A[1]+(B[1]-A[1])*f);x.stroke()}ball(x,A[0]+(B[0]-A[0])*f,A[1]+(B[1]-A[1])*f,hot?3:2.1,hot?C.fg:col)}}
+  const by=h-13,a='time',m=x.measureText(a).width+10;for(const g of[-1,1]){const x0=cx+g*62,x1=cx+g*(w/2-14-m);line(x,[[x0,by-4],[x1,by-4]],g>0?C.a:C.b,1.6);line(x,[[x1-g*6,by-9],[x1,by-4],[x1-g*6,by+1]],g>0?C.a:C.b,1.6);words(x,a,cx+g*(w/2-12),by,C.fg,g>0?'right':'left')}
+  words(x,'Janus point',cx,by,C.fg,'center');const n=pairs[0].n+pairs[1].n;words(x,'90 fractons',12,20,C.fg);words(x,(n||'no')+(pairs[0].big||pairs[1].big?' bound group':' bound pair')+(n===1?'':'s'),w-12,20,C.fg,'right')}}});
+// 5. Singh & Choudhury, Eqs. 1-3: one flipped spin on 64 spins with equal links at distances 1, 2, 4, 8 ... (open ends) and random fields
+// drawn from [-h, h]. The chain is bent into an arc to show the links; height = field. Exact dynamics, one random sample, run live
+fig(5,()=>{const N=64,Z=300,dt=.005,SUB=4,links=[];for(let d=1;d<N;d*=2)for(let i=0;i+d<N;i++)links.push([i,i+d,d]);
+ let h=0,U=[],s0=32,a,b,a0,b0,k=0,wait=0,hist=[],ref=[],amp=0,turn=.3,tilt=.62,grab=null,moved=0,first=true,stop=0,spot=[];const tour=[0,30,6,40];
+ const mul=(v,o,f)=>{for(let i=0;i<N;i++)o[i]=f*U[i]*v[i];for(const[i,j]of links){o[i]+=v[j];o[j]+=v[i]}},t1=new Float64Array(N),t2=new Float64Array(N);
+ // one step of -i H psi, fourth-order Runge-Kutta
+ const evolve=(A,B,f)=>{const R=A.slice(),I=B.slice();let x=A,y=B;for(const[w,s]of[[1/6,.5],[1/3,.5],[1/3,1],[1/6,0]]){mul(y,t1,f);mul(x,t2,f);for(let i=0;i<N;i++){R[i]+=dt*w*t1[i];I[i]-=dt*w*t2[i]}x=A.map((v,i)=>v+dt*s*t1[i]);y=B.map((v,i)=>v-dt*s*t2[i])}return[R,I]};
+ const zero=()=>{U=Array.from({length:N},()=>2*Math.random()-1);a=new Float64Array(N);a[s0]=1;b=new Float64Array(N);a0=a.slice();b0=b.slice();k=0;wait=0;hist=[1];ref=[1]},move=()=>{for(let q=0;q<SUB;q++){[a,b]=evolve(a,b,h);[a0,b0]=evolve(a0,b0,0)}k++;hist.push(a[s0]**2+b[s0]**2);ref.push(a0[s0]**2+b0[s0]**2)};
+ const el=$('f5');el.style.cursor='grab';el.style.touchAction='pan-y';const at=e=>{const r=el.getBoundingClientRect(),q=el.clientWidth/r.width;return[(e.clientX-r.left)*q,(e.clientY-r.top)*q]};el.onpointerdown=e=>{grab=at(e);moved=0;el.setPointerCapture(e.pointerId);el.style.cursor='grabbing'};el.onpointermove=e=>{if(!grab)return;const p=at(e);moved+=Math.abs(p[0]-grab[0])+Math.abs(p[1]-grab[1]);turn+=(p[0]-grab[0])*.01;tilt=Math.max(.15,Math.min(1.5,tilt+(p[1]-grab[1])*.008));grab=p;if(!play)sims.find(q=>q.c===el).draw()};
+ el.onpointerup=()=>{if(grab&&moved<5){let m=22,j=-1;spot.forEach((q,i)=>{const d=Math.hypot(q[0]-grab[0],q[1]-grab[1]);if(d<m){m=d;j=i}});if(j>=0){s0=j;stop=1500;zero();if(!play)sims.find(q=>q.c===el).draw()}}grab=null;el.style.cursor='grab'};el.onpointercancel=()=>{grab=null};
+ return{start:0,set(v){h=v;const f=first;first=false;zero();if(!f){stop=1500;if(!play)amp=Math.sqrt(h/40)}},read:()=>h?h.toFixed(0)+' J':'none',test:(v,s)=>{h=v;s0=s;zero();for(let i=0;i<Z;i++)move();let n=0;for(let i=0;i<N;i++)n+=a[i]**2+b[i]**2;return[hist.slice(150).reduce((p,q)=>p+q)/151,n]},
+ step(o){amp+=(Math.sqrt(h/40)-amp)*.12;if(!grab&&play)turn+=.004;if(stop>0)stop--;if(k<Z)move();else if(++wait>50){if(!stop&&play){tour.push(tour.shift());h=tour[0];o.bar.value=h}zero()}},
+ draw(x,w,H){x.fillStyle=C.bg;x.fillRect(0,0,w,H);const cx=w/2,cy=H*.385,R=w*.36,up=H*.13*amp,sn=Math.sin(tilt)*.72,cs=Math.cos(tilt),P=[],F=[];for(let i=0;i<N;i++){const g=turn+(i/(N-1))*5.95+Math.PI/2+.17,X=Math.cos(g),Y=Math.sin(g);F.push([cx+X*R,cy+Y*R*sn]);P.push([cx+X*R,cy+Y*R*sn-U[i]*up*cs,Y])}spot=P;const p=Array.from(a,(v,i)=>v*v+b[i]*b[i]);
+  if(amp>.03)for(let i=0;i<N;i++)line(x,[F[i],P[i]],veil(C.dim,.5),1);x.lineWidth=.8;x.strokeStyle=veil(C.b,.26);x.beginPath();for(const[i,j]of links){x.moveTo(P[i][0],P[i][1]);x.lineTo(P[j][0],P[j][1])}x.stroke();
+  for(const[i,j]of links){const f=2*Math.abs(a[i]*b[j]-b[i]*a[j]);if(f>.004)line(x,[P[i],P[j]],veil(C.a,Math.min(1,.12+f*5)),Math.min(3.5,.8+f*9))}
+  P.map((q,i)=>[q,i]).sort((u,v)=>u[0][2]-v[0][2]).forEach(([q,i])=>{const r=1.7+Math.sqrt(p[i])*12;if(p[i]>.03)ball(x,q[0],q[1],r*1.7,veil(C.hot,.16));ball(x,q[0],q[1],r,`rgb(${ramp(RAMP,.42+.58*Math.min(1,Math.sqrt(p[i])*1.6)).map(Math.round)})`)});const c0=P[s0];x.strokeStyle=C.fg;x.lineWidth=1.8;x.beginPath();x.arc(c0[0],c0[1],8,0,7);x.stroke();
+  const L=12,E=w-12,top=H*.83,bot=H-8,Xt=i=>L+i/Z*(E-L),Yt=v=>bot-v*(bot-top);x.fillStyle=veil(C.bg,.7);x.fillRect(0,top-22,w,H-top+22);line(x,[[L,bot],[E,bot]],C.dim,1);line(x,ref.map((v,i)=>[Xt(i),Yt(v)]),veil(C.b,.8),1.5);line(x,hist.map((v,i)=>[Xt(i),Yt(v)]),C.a,2.4);const m=hist.length-1;ball(x,Xt(m),Yt(hist[m]),4,C.a);words(x,'Still at the start',L,top-7,C.fg);if(h)words(x,'thin: no fields',w*.6,top-7,C.b,'center');words(x,Math.round(hist[m]*100)+'%',E,top-7,C.a,'right')}}});
+// 6. Anisur, Singh & Choudhury: two interacting bosons whose hops to the right and left differ (Hatano-Nelson lattice)
+fig(6,()=>{const L=61,M=30,U=5,Z=120,dt=.03,per=3;let del=.15,a,b,k,img,g,mean=0,wait=0;const H=v=>{const o=new Float64Array(L*L),r=1+del,l=1-del;for(let i=0;i<L;i++)for(let j=0;j<L;j++){const p=i*L+j;let s=i===j?U*v[p]:0;if(i)s-=r*v[p-L];if(i<L-1)s-=l*v[p+L];if(j)s-=r*v[p-1];if(j<L-1)s-=l*v[p+1];o[p]=s}return o};
+ const look=()=>{const n=new Float64Array(L);let s=0;for(let i=0;i<L;i++)for(let j=0;j<L;j++){const p=a[i*L+j]**2+b[i*L+j]**2;n[i]+=2*p;s+=p}mean=0;const im=g.createImageData(L,1);for(let i=0;i<L;i++){n[i]/=s;mean+=(i-M)*n[i]/2;const c=ramp(RAMP,Math.pow(n[i]/2,.45)*1.15);im.data[4*i]=c[0];im.data[4*i+1]=c[1];im.data[4*i+2]=c[2];im.data[4*i+3]=255}g.putImageData(im,0,k);const q=1/Math.sqrt(s);for(let p=0;p<L*L;p++){a[p]*=q;b[p]*=q}};
+ const zero=()=>{a=new Float64Array(L*L);b=new Float64Array(L*L);a[M*L+M]=1;k=0;wait=0;img=sheet(L,Z+1);g=img.getContext('2d');g.fillStyle=C.bg;g.fillRect(0,0,L,Z+1);look()};
+ const move=()=>{for(let q=0;q<per;q++){let R=a.slice(),I=b.slice(),x=a,y=b;for(const[w,s]of[[1/6,.5],[1/3,.5],[1/3,1],[1/6,0]]){const hy=H(y),hx=H(x);for(let p=0;p<L*L;p++){R[p]+=dt*w*hy[p];I[p]-=dt*w*hx[p]}if(s){const X=new Float64Array(L*L),Y=new Float64Array(L*L);for(let p=0;p<L*L;p++){X[p]=a[p]+dt*s*hy[p];Y[p]=b[p]-dt*s*hx[p]}x=X;y=Y}}a=R;b=I}k++;look()};
+ return{start:15,set(v){del=v/100;zero()},read:()=>del.toFixed(2),mean:()=>mean,step(){if(k<Z)move();else if(++wait>90)zero()},draw(x,w,h){x.fillStyle=C.bg;x.fillRect(0,0,w,h);x.imageSmoothingEnabled=true;x.drawImage(img,0,0,w,h);x.setLineDash([3,5]);line(x,[[w/2,0],[w/2,h]],veil(C.fg,.5),1.2);x.setLineDash([]);words(x,'position',12,20,C.fg);words(x,'time ↓',w-12,20,C.fg,'right')}}});
+// 7. Dutta & Choudhury, Eq. 1: non-Hermitian Creutz ladder with t = 1, gamma0 = 0.5. Ladder: a wave started in the middle, exact dynamics,
+// rescaled to total 1. Map: log of the growth factor (their skin-effect length). Energies: closed ring (Eq. 3) and long open chain (Eq. 7)
+fig(7,()=>{const g0=.5,L=31,N=2*L,Z=330,dt=.012,SUB=4,TX=1.6,GY=1.2,MW=48,MH=36;let t0=.6,G=.55,re,im,k=0,wait=0,ring=[],open=[],kind='',ph=0,yaw=.28,tilt=.5,grab=null,first=true,stop=0,map=null,box=[0,0,1,1],shown=new Float64Array(N);const tour=[[.6,.55],[1,.5],[1.4,.8],[.6,.3]];
+ const root=(a,b)=>{const m=Math.hypot(a,b),x=Math.sqrt(Math.max(0,(m+a)/2)),y=Math.sqrt(Math.max(0,(m-a)/2));return[x,b<0?-y:y]},at=q=>{const g=1+t0,u=1-t0,f=G+g0,p=G-g0,c=Math.cos(q),s=Math.sin(q),ar=p+u+(f-g)*c,ai=-(f-g)*s,br=p-u+(f+g)*c,bi=(f+g)*s;return root(-(ar*br-ai*bi),-(ar*bi+ai*br))};
+ const push=(t,g)=>{const a=Math.abs((g+g0+1+t)*(g-g0+1-t)),b=Math.abs((g+g0-1-t)*(g-g0-1+t));return a<1e-9&&b<1e-9?0:Math.log((a+1e-9)/(b+1e-9))},caged=()=>Math.abs(t0-1)<.012&&Math.abs(G-g0)<.012;
+ // -i H on (x + i y); sites are a_j, b_j in turn
+ const act=(x,y,X,Y)=>{X.fill(0);Y.fill(0);const add=(to,fr,r,i)=>{X[to]+=r*y[fr]+i*x[fr];Y[to]+=-r*x[fr]+i*y[fr]},R=1+G,l=1-G,c=-(t0+g0),d=-(t0-g0);for(let j=0;j<L-1;j++){const a=2*j,b=a+1,A=a+2,B=a+3;add(A,a,0,-R);add(a,A,0,l);add(B,b,0,R);add(b,B,0,-l);add(A,b,c,0);add(B,a,c,0);add(a,B,d,0);add(b,A,d,0)}};
+ const X=new Float64Array(N),Y=new Float64Array(N),move=()=>{for(let q=0;q<SUB;q++){const R=re.slice(),I=im.slice();let x=re,y=im;for(const[w,s]of[[1/6,.5],[1/3,.5],[1/3,1],[1/6,0]]){act(x,y,X,Y);for(let i=0;i<N;i++){R[i]+=dt*w*X[i];I[i]+=dt*w*Y[i]}x=re.map((v,i)=>v+dt*s*X[i]);y=im.map((v,i)=>v+dt*s*Y[i])}let n=0;for(let i=0;i<N;i++)n+=R[i]*R[i]+I[i]*I[i];n=1/Math.sqrt(n);re=R.map(v=>v*n);im=I.map(v=>v*n)}k++};
+ const zero=()=>{re=new Float64Array(N);im=new Float64Array(N);re[L-1]=1;k=0;wait=0},go=()=>{ring=[];let last=null;for(let i=0;i<=180;i++){let e=at(i/180*6.283185307);if(last&&(e[0]-last[0])**2+(e[1]-last[1])**2>(e[0]+last[0])**2+(e[1]+last[1])**2)e=[-e[0],-e[1]];ring.push(e);last=e}const U=(1+t0)**2-(G+g0)**2,V=(1-t0)**2-(G-g0)**2,uv=root(U*V,0);open=[];for(let i=1;i<=30;i++){const c=Math.cos(i*Math.PI/31);open.push(root(U+V+2*uv[0]*c,2*uv[1]*c))}const r=open.every(e=>Math.abs(e[1])<1e-6),m=open.every(e=>Math.abs(e[0])<1e-6);kind=r?'real':m?'imaginary':'complex';zero()};
+ const el=$('f7');el.style.touchAction='pan-y';const spot=e=>{const r=el.getBoundingClientRect(),q=el.clientWidth/r.width;return[(e.clientX-r.left)*q,(e.clientY-r.top)*q]},inMap=p=>p[0]<box[0]+box[2]+6&&p[1]>box[1]-6,pick=p=>{t0=Math.max(0,Math.min(1,(p[0]-box[0])/box[2]))*TX;G=(1-Math.max(0,Math.min(1,(p[1]-box[1])/box[3])))*GY;if(Math.hypot((t0-1)/TX*box[2],(G-g0)/GY*box[3])<7){t0=1;G=g0}G=Math.round(G*100)/100;$('s7').value=G*100;$('o7').textContent=G.toFixed(2);stop=1500;go();if(!play)sims.find(q=>q.c===el).draw()};
+ el.onpointerdown=e=>{const p=spot(e);el.setPointerCapture(e.pointerId);grab=inMap(p)?'map':p;if(grab==='map')pick(p)};el.onpointermove=e=>{const p=spot(e);if(!grab){el.style.cursor=inMap(p)?'crosshair':'grab';return}if(grab==='map')pick(p);else{yaw=Math.max(-.9,Math.min(.9,yaw+(p[0]-grab[0])*.006));tilt=Math.max(.12,Math.min(1.2,tilt+(p[1]-grab[1])*.008));grab=p;if(!play)sims.find(q=>q.c===el).draw()}};el.onpointerup=el.onpointercancel=()=>{grab=null};
+ return{start:55,at,set(v){G=v/100;if(!first)stop=1500;first=false;go()},read:()=>G.toFixed(2),kind:()=>kind,wide:()=>Math.max(...ring.map(e=>Math.abs(e[1]))),
+ step(o){ph=(ph+.6)%180;if(stop>0)stop--;if(k<Z)move();else if(++wait>45){if(!stop&&play){tour.push(tour.shift());[t0,G]=tour[0];o.bar.value=Math.round(G*100);go()}else zero()}for(let i=0;i<N;i++)shown[i]+=(re[i]**2+im[i]**2-shown[i])*.5},
+ draw(x,w,h){x.fillStyle=C.bg;x.fillRect(0,0,w,h);const s=push(t0,G),cy=h*.45,S=w*.41,cw=Math.cos(yaw),sw=Math.sin(yaw),si=Math.sin(tilt),co=Math.cos(tilt),put=(j,z,v)=>{const a=(j/(L-1)*2-1),X3=a*cw+z*sw,D=z*cw-a*sw,f=1/(1-D*.22);return[w/2+X3*S*f,cy+D*S*si*.3*f-v*(.45+.55*co)*f,D]},rail=[-.4,.4];
+  if(!play)for(let i=0;i<N;i++)shown[i]=re[i]**2+im[i]**2;
+  const mix=(p,q,t)=>{const a=rgb(p),b=rgb(q);return'#'+a.map((v,i)=>Math.round(v+(b[i]-v)*t).toString(16).padStart(2,'0')).join('')},way=mix(C.fg,s>0?C.a:C.b,caged()?0:Math.min(1,Math.abs(s)*1.5));x.strokeStyle=veil(C.dim,.8);x.lineWidth=1;x.beginPath();for(let j=0;j<L-1;j++)for(const[p,q]of[[0,1],[1,0]]){const a=put(j,rail[p],0),b=put(j+1,rail[q],0);x.moveTo(a[0],a[1]);x.lineTo(b[0],b[1])}x.stroke();
+  const V=v=>Math.min(h*.36,Math.pow(v,.55)*h*.52);for(const r of[0,1]){const col=r?way:mix(way,C.bg,.32),base=[],up=[];for(let j=0;j<L;j++){base.push(put(j,rail[r],0));up.push(put(j,rail[r],V(shown[2*j+r])))}x.fillStyle=veil(col,.3);x.beginPath();base.forEach((q,i)=>i?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]));for(let j=L-1;j>=0;j--)x.lineTo(up[j][0],up[j][1]);x.fill();line(x,base,veil(col,.7),1.4);line(x,up,col,2);for(let j=0;j<L;j++)ball(x,base[j][0],base[j][1],1.5+3.5*Math.sqrt(shown[2*j+r]),col)}
+  const m0=put((L-1)/2,-.58,0),m1=put((L-1)/2,.58,0);x.setLineDash([2,3]);line(x,[m0,m1],C.fg,1.2);x.setLineDash([]);
+  words(x,caged()?'Caged':Math.abs(s)<.12?'Spreads both ways':s>0?'Piles up on the right':'Piles up on the left',12,18,C.fg);
+  const by=h*.68,bh=h-by-8,bw=w*.42;box=[12,by,bw,bh];if(!map){map=sheet(MW,MH);const g=map.getContext('2d'),B=rgb(C.bg),A=rgb(C.a),E=rgb(C.b);for(let i=0;i<MW;i++)for(let j=0;j<MH;j++){const v=Math.tanh(push((i+.5)/MW*TX,(1-(j+.5)/MH)*GY)/2.2),c=v>0?A:E,a=Math.pow(Math.abs(v),.8)*.95;g.fillStyle=`rgb(${B.map((q,n)=>Math.round(q+(c[n]-q)*a))})`;g.fillRect(i,j,1,1)}}
+  x.imageSmoothingEnabled=true;x.drawImage(map,12,by,bw,bh);x.strokeStyle=C.dim;x.lineWidth=1;x.strokeRect(12,by,bw,bh);const Mx=12+t0/TX*bw,My=by+bh-G/GY*bh,dx=12+1/TX*bw,dy=by+bh-g0/GY*bh;x.save();x.translate(dx,dy);x.rotate(Math.PI/4);x.strokeStyle=C.fg;x.lineWidth=1.6;x.fillStyle=C.bg;x.fillRect(-4.5,-4.5,9,9);x.strokeRect(-4.5,-4.5,9,9);x.restore();ball(x,Mx,My,6.5,C.bg);ball(x,Mx,My,4.8,C.fg);words(x,'◇ cage',12,by-6,C.fg);
+  const ex=w*.75,ey=by+bh/2,mr=Math.max(.4,...ring.map(e=>Math.abs(e[0]))),mi=Math.max(.2,...ring.map(e=>Math.abs(e[1])),...open.map(e=>Math.abs(e[1]))),K=Math.min(w*.2/mr,bh*.46/mi),Pt=(e,g)=>[ex+g*e[0]*K,ey-g*e[1]*K];line(x,[[w*.53,ey],[w-12,ey]],C.dim,1);line(x,[[ex,by],[ex,by+bh]],C.dim,1);for(const g of[1,-1]){line(x,ring.map(e=>Pt(e,g)),C.a,2.2);for(const e of open)ball(x,...Pt(e,g),1.9,C.b);ball(x,...Pt(ring[ph|0],g),4,C.fg)}words(x,'open ladder: '+kind,w-12,by-6,C.b,'right')}}});
+// 8. Gangopadhay & Choudhury, Eq. 4: H = -(1-l) 2Sx + 4 l (J/N) Sz^2 with l = sin^2[(pi/2) sin^2(pi t/2)], plus a first-order counterdiabatic
+// term. 100 spins, J = 3.125, exact dynamics, run live. Globes: Husimi function of the state. Curves: entropy of one spin with the rest
+fig(8,()=>{const S=50,N=2*S,d=N+1,J=3.125,K=5120,dt=2/K,F=80,CY=12,TH=40,PH=80,T=6.283185307,sm=i=>S-i,sx=Array.from({length:d-1},(_,i)=>Math.sqrt(S*(S+1)-sm(i)*(sm(i)-1))/2),zz=Array.from({length:d},(_,i)=>4*J/N*sm(i)**2),oy=sx.map((v,i)=>v*(sm(i)+sm(i+1))*8*J/N),lf=[0];for(let i=1;i<=N;i++)lf.push(lf[i-1]+Math.log(i));
+ // counterdiabatic coefficient: minimises Tr G^2, G = dH/dl - i alpha [H, O]; all traces are fixed numbers times powers of l
+ const mul=(A,B)=>{const M=new Float64Array(d*d);for(let i=0;i<d;i++)for(let k=Math.max(0,i-2);k<=Math.min(d-1,i+2);k++){const v=A[i*d+k];if(v)for(let j=Math.max(0,k-2);j<=Math.min(d-1,k+2);j++)M[i*d+j]+=v*B[k*d+j]}return M},mat=f=>{const M=new Float64Array(d*d);f(M);return M},X=mat(M=>sx.forEach((v,i)=>{M[i*d+i+1]=M[(i+1)*d+i]=-2*v})),Z=mat(M=>zz.forEach((v,i)=>{M[i*d+i]=v})),Y=mat(M=>oy.forEach((v,i)=>{M[i*d+i+1]=-v;M[(i+1)*d+i]=v})),com=A=>{const p=mul(A,Y),q=mul(Y,A);return p.map((v,i)=>v-q[i])},cx=com(X),cz=com(Z),dH=Z.map((v,i)=>v-X[i]),dot=(p,q)=>{let s=0;for(let i=0;i<d;i++)for(let j=Math.max(0,i-4);j<=Math.min(d-1,i+4);j++)s+=p[i*d+j]*q[j*d+i];return s},c=[dot(dH,cx),dot(dH,cz),dot(cx,cx),dot(cx,cz),dot(cz,cz)],alpha=l=>-(c[0]*(1-l)+c[1]*l)/(c[2]*(1-l)**2+2*c[3]*l*(1-l)+c[4]*l*l);
+ const AL=[];for(let i=0;i<=K;i++){const u=i*dt,q=Math.sin(Math.PI*u/2)**2,l=Math.sin(Math.PI/2*q)**2,dl=Math.sin(Math.PI*q)*Math.PI/2*Math.PI*Math.sin(Math.PI*u/2)*Math.cos(Math.PI*u/2);AL.push([l,dl*alpha(l)])}
+ const coh=new Float64Array(d);for(let i=0;i<d;i++)coh[i]=Math.exp(.5*(lf[N]-lf[i]-lf[N-i])-S*Math.log(2));
+ let a=1,A,B,n=0,hist,wait=0,first=true;const fresh=()=>({re:coh.slice(),im:new Float64Array(d)}),mid=J*S/2;
+ const der=(p,o,l,k,s,r)=>{for(let i=0;i<d;i++){let h=l*(zz[i]-2*mid)*o[i],y=0;if(i){h-=2*(1-l)*sx[i-1]*o[i-1];y+=oy[i-1]*p[i-1]}if(i<d-1){h-=2*(1-l)*sx[i]*o[i+1];y-=oy[i]*p[i+1]}r[i]=s*h+k*y}};
+ const kr=new Float64Array(d),ki=new Float64Array(d),W4=[[1/6,.5,0],[1/3,.5,1],[1/3,1,1],[1/6,0,2]];
+ const go=(q,i,s)=>{const h=2*dt,R=q.re.slice(),I=q.im.slice(),x=q.re.slice(),y=q.im.slice();for(const[w,g,m]of W4){const[l,k]=AL[i+m];der(x,y,l,k*s,1,kr);der(y,x,l,k*s,-1,ki);for(let j=0;j<d;j++){R[j]+=h*w*kr[j];I[j]+=h*w*ki[j];x[j]=q.re[j]+h*g*kr[j];y[j]=q.im[j]+h*g*ki[j]}}q.re=R;q.im=I};
+ const ent=q=>{let z=0,x=0,y=0,s=0;for(let j=0;j<d;j++){const p=q.re[j]**2+q.im[j]**2;s+=p;z+=p*sm(j);if(j<d-1){x+=2*sx[j]*(q.re[j]*q.re[j+1]+q.im[j]*q.im[j+1]);y+=2*sx[j]*(q.re[j]*q.im[j+1]-q.im[j]*q.re[j+1])}}const r=Math.min(1,Math.hypot(x,y,z)/s/S),f=p=>p>1e-12?-p*Math.log(p):0;return(f((1+r)/2)+f((1-r)/2))/Math.LN2};
+ const back=q=>{let x=0,y=0,s=0;for(let j=0;j<d;j++){x+=coh[j]*q.re[j];y+=coh[j]*q.im[j];s+=q.re[j]**2+q.im[j]**2}return(x*x+y*y)/s};
+ const move=()=>{for(let k=0;k<K/2/F;k++){const i=(n*K/F+2*k)%K;go(A,i,a);go(B,i,0)}n++;hist.push([ent(A),ent(B)])},zero=()=>{A=fresh();B=fresh();n=0;wait=0;hist=[[0,0]]};
+ // Husimi function on a grid: overlap with a coherent state pointing along (theta, phi)
+ const w8=[];for(let t=0;t<TH;t++){const th=(t+.5)/TH*Math.PI,c1=Math.log(Math.cos(th/2)),s1=Math.log(Math.sin(th/2)),row=[];for(let i=0;i<d;i++){const v=Math.exp(.5*(lf[N]-lf[i]-lf[N-i])+(N-i)*c1+i*s1);if(v>2e-4)row.push([i,v])}w8.push([row[0][0],Float64Array.from(row,e=>e[1])])}const co=new Float64Array(PH),si=new Float64Array(PH);for(let p=0;p<PH;p++){co[p]=Math.cos(p/PH*T);si[p]=Math.sin(p/PH*T)}
+ const husimi=q=>{const o=new Float32Array(TH*PH),re=q.re,im=q.im;for(let t=0;t<TH;t++){const i0=w8[t][0],v=w8[t][1],m=v.length;for(let p=0;p<PH;p++){let x=0,y=0,e=(i0*p)%PH;for(let k=0;k<m;k++){const g=co[e],s=si[e],u=v[k],a=re[i0+k],b=im[i0+k];x+=u*(a*g+b*s);y+=u*(b*g-a*s);e+=p;if(e>=PH)e-=PH}o[t*PH+p]=x*x+y*y}}return o};let seenH=[],flip=0;
+ let turn=0,sway=0,tilt=.42,grab=null,pix=null,key='',globe=null;const LUT=[];for(let i=0;i<256;i++)LUT.push(ramp(RAMP,.1+.9*Math.pow(i/255,1)));
+ const el=$('f8');el.style.cursor='grab';el.style.touchAction='pan-y';el.onpointerdown=e=>{grab=[e.clientX,e.clientY];el.setPointerCapture(e.pointerId);el.style.cursor='grabbing'};el.onpointermove=e=>{if(!grab)return;turn-=(e.clientX-grab[0])*.012;tilt=Math.max(-1.4,Math.min(1.4,tilt+(e.clientY-grab[1])*.009));grab=[e.clientX,e.clientY];if(!play)sims.find(q=>q.c===el).draw()};el.onpointerup=el.onpointercancel=()=>{grab=null;el.style.cursor='grab'};
+ return{start:100,set(v){a=v/100;zero();if(first)for(let i=0;i<F*2.4;i++)move();first=false},read:()=>Math.round(a*100)+'%',info:()=>({A,B,n,F,ent,back,husimi,hist}),
+ step(){if(!grab)sway+=.012;if(n<F*CY)move();else if(++wait>60)zero()},
+ draw(x,w,h){x.fillStyle=C.bg;x.fillRect(0,0,w,h);const R=Math.min(h*.275,w*.19),cy=h*.4,q=1.5,D=Math.ceil(2*R*q),id=D+'|'+tilt.toFixed(3);if(id!==key){key=id;pix=new Float32Array(D*D*3);const ct=Math.cos(tilt),st=Math.sin(tilt);for(let b=0,p=0;b<D;b++)for(let e=0;e<D;e++,p+=3){const X=(e+.5)/D*2-1,Y=1-(b+.5)/D*2,r2=X*X+Y*Y;if(r2>1){pix[p]=-1;continue}const Q=Math.sqrt(1-r2),up=Y*ct+Q*st,fr=Q*ct-Y*st;pix[p]=Math.max(0,Math.min(TH-1.001,Math.acos(Math.max(-1,Math.min(1,up)))/Math.PI*TH-.5));pix[p+1]=(Math.atan2(X,fr)/T+2)*PH;pix[p+2]=.66+.34*Math.max(0,Q*.8+X*-.25+Y*.35)}if(!globe||globe.width!==D)globe=sheet(D,D)}
+  const g=globe.getContext('2d'),off=(((turn+.35*Math.sin(sway))/T%1)+1)*PH;flip^=1;[[A,.27,'Steered'],[B,.73,'Not steered']].forEach(([s,f,name],e8)=>{if(!seenH[e8]||!play||n<2||flip===e8)seenH[e8]=husimi(s);const H=seenH[e8],im=g.createImageData(D,D);for(let p=0,e=0;p<pix.length;p+=3,e+=4){if(pix[p]<0)continue;const t=pix[p]|0,ft=pix[p]-t,u=pix[p+1]+off,ui=u|0,fu=u-ui,a0=ui%PH,a1=(ui+1)%PH,v=(H[t*PH+a0]*(1-fu)+H[t*PH+a1]*fu)*(1-ft)+(H[(t+1)*PH+a0]*(1-fu)+H[(t+1)*PH+a1]*fu)*ft,k=LUT[Math.min(255,Math.pow(v,.38)*255)|0],l=pix[p+2];im.data[e]=k[0]*l;im.data[e+1]=k[1]*l;im.data[e+2]=k[2]*l;im.data[e+3]=255}g.putImageData(im,0,0);const cx=w*f;x.imageSmoothingEnabled=true;x.drawImage(globe,cx-R,cy-R,2*R,2*R);x.strokeStyle=s===A?C.a:C.b;x.lineWidth=1.6;x.beginPath();x.arc(cx,cy,R,0,7);x.stroke();words(x,name,cx,18,C.fg,'center')});
+  const L=12,E=w-12,top=h*.79,bot=h-9,Xt=i=>L+i/(F*CY)*(E-L),Yt=v=>bot-v*(bot-top);line(x,[[L,bot],[E,bot]],C.dim,1);x.setLineDash([3,4]);line(x,[[L,top],[E,top]],C.dim,1);x.setLineDash([]);line(x,hist.map((v,i)=>[Xt(i),Yt(v[1])]),C.b,1.8);line(x,hist.map((v,i)=>[Xt(i),Yt(v[0])]),C.a,2.4);const m=hist.length-1;ball(x,Xt(m),Yt(hist[m][1]),4,C.b);ball(x,Xt(m),Yt(hist[m][0]),4,C.a);words(x,'Entanglement',L,top-6,C.fg);words(x,`cycle ${(n/F).toFixed(1)}`,E,top-6,C.fg,'right')}}});
+// 9. Singam, Jones & Prakash: Rice-Mele band edges E = +-sqrt(J^2 + delta^2) over the (J, delta) plane, a double cone. Colour and arrows:
+// Berry phase of the filled band. Level: chemical potential. White lines: end states at E = +-J, which exist for delta > 0 only
+fig(9,()=>{const T=6.283185307,A=36,B=6,RM=.96;let mu=0,ph=0,held=80,first=true,turn=.5,tilt=.5,grab=null;
+ const berry=(J,D)=>{let ar=1,ai=0,p=null,f=null;const n=48;for(let i=0;i<=n;i++){const k=i/n*T,gx=(1-D)/2+(1+D)/2*Math.cos(k),gy=(1+D)/2*Math.sin(k),g=Math.sqrt(gx*gx+gy*gy+J*J),z=-J;let u;if(z>0){const q=Math.sqrt(2*g*(g+z));u=[-gx/q,gy/q,(g+z)/q,0]}else{const q=Math.sqrt(2*g*(g-z));u=[(z-g)/q,0,gx/q,gy/q]}if(i===n)u=f;if(!i)f=u;if(p){const r=p[0]*u[0]+p[1]*u[1]+p[2]*u[2]+p[3]*u[3],m=p[0]*u[1]-p[1]*u[0]+p[2]*u[3]-p[3]*u[2],a=ar*r-ai*m;ai=ar*m+ai*r;ar=a}p=u}return Math.atan2(ai,ar)};
+ const wheel=[C.a,C.ramp[4],C.b,C.ramp[2],C.a].map(rgb),hue2=(g,al)=>{const c=ramp(wheel,((g/T)%1+1)%1);return`rgba(${c.map(Math.round)},${al})`};
+ const cell=[];for(let i=0;i<B;i++)for(let j=0;j<A;j++){const r=(i+.5)/B*RM,a=(j+.5)/A*T;cell.push([i/B*RM,(i+1)/B*RM,j/A*T,(j+1)/A*T,berry(r*Math.cos(a),r*Math.sin(a))])}
+ const field=[];for(const[r,n]of[[.26,8],[.5,14],[.76,20]])for(let j=0;j<n;j++){const a=(j+.5)/n*T;field.push([r*Math.cos(a),r*Math.sin(a),r,berry(r*Math.cos(a),r*Math.sin(a))])}
+ const el=$('f9');el.style.cursor='grab';el.style.touchAction='pan-y';el.onpointerdown=e=>{grab=[e.clientX,e.clientY];el.setPointerCapture(e.pointerId);el.style.cursor='grabbing'};el.onpointermove=e=>{if(!grab)return;turn+=(e.clientX-grab[0])*.01;tilt=Math.max(.12,Math.min(1.45,tilt+(e.clientY-grab[1])*.008));grab=[e.clientX,e.clientY];if(!play)sims.find(q=>q.c===el).draw()};el.onpointerup=el.onpointercancel=()=>{grab=null;el.style.cursor='grab'};
+ return{start:35,berry,set(v){mu=v/100;ph=Math.asin(Math.max(-1,Math.min(1,mu/.8)));held=first?80:600;first=false},read:()=>mu.toFixed(2),
+ step(o){if(!play)return;if(!grab)turn+=.006;if(held>0){held--;return}ph+=.012;mu=.8*Math.sin(ph);o.bar.value=Math.round(mu*100)},
+ draw(x,w,h){x.fillStyle=C.bg;x.fillRect(0,0,w,h);const cx=w/2,cy=h*.52,R=w*.3,V=h*.275,ct=Math.cos(turn),st=Math.sin(turn),si=Math.sin(tilt),co=Math.cos(tilt),m=Math.abs(mu),put=(J,D,E)=>{const a=J*ct-D*st,b=J*st+D*ct,z=b*co-E*si*V/R,f=1/(1+z*.16);return[cx+a*R*f,cy+(-b*si*R-E*co*V*1.05)*f,z]};
+  const poly=(p,col)=>{x.fillStyle=col;x.beginPath();p.forEach((q,i)=>i?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]));x.closePath();x.fill()};
+  // the cone of one band between two radii: states below the level are solid, states above it are faint
+  const cone=(sg,r0,r1,full)=>{if(r1-r0<1e-3)return;const L=[];for(const[a,b,s,t,g]of cell){const p=Math.max(a,r0),q=Math.min(b,r1);if(q<=p)continue;const P=[[p,s],[q,s],[q,t],[p,t]].map(([r,k])=>put(r*Math.cos(k),r*Math.sin(k),sg*r));L.push([(P[0][2]+P[1][2]+P[2][2]+P[3][2]),P,g])}L.sort((a,b)=>b[0]-a[0]);for(const[,P,g]of L){poly(P,hue2(g,full?.92:.1));if(full){x.strokeStyle=hue2(g,1);x.lineWidth=.8}else{x.strokeStyle=hue2(g,.34);x.lineWidth=.7}x.stroke()}};
+  const level=()=>{const ring=r=>{const p=[];for(let i=0;i<60;i++)p.push(put(r*Math.cos(i/60*T),r*Math.sin(i/60*T),mu));return p};poly(ring(RM),veil(C.dim,.2));const e=ring(RM);line(x,[...e,e[0]],veil(C.fg,.45),1);
+   if(m>.012){poly(ring(m),veil(C.fg,.2));const c=ring(m);line(x,[...c,c[0]],C.fg,1.6)}
+   for(const[J,D,r,g]of field){if(r<m+.1)continue;const q=.085,c=Math.cos(g)*q,s=Math.sin(g)*q,a=put(J-c,D-s,mu),b=put(J+c,D+s,mu),u=put(J+c*.1-s*.55,D+s*.1+c*.55,mu),v=put(J+c*.1+s*.55,D+s*.1-c*.55,mu);x.lineCap='round';for(const[c2,wd]of[[veil(C.bg,.8),5],[hue2(g,1),2.2]]){line(x,[a,b],c2,wd);line(x,[u,b,v],c2,wd)}}
+   const end=Math.sqrt(RM*RM-m*m);for(const s of m>.012?[1,-1]:[1])line(x,[put(s*mu,0,mu),put(s*mu,end,mu)],C.fg,3);if(m<=.012){const q=put(0,0,0);ball(x,q[0],q[1],4.5,C.fg)}};
+  if(mu>=0){cone(-1,0,RM,true);cone(1,0,m,true);level();cone(1,m,RM,false)}else{cone(-1,m,RM,true);level();cone(-1,0,m,false);cone(1,0,RM,false)}
+  const say=(t,a,b,al)=>{const q=x.measureText(t).width;x.fillStyle=veil(C.bg,.75);x.fillRect(al==='right'?a-q-4:a-4,b-14,q+8,19);words(x,t,a,b,C.fg,al)};say(m>.012?'Disc: gapless':'One gapless point',12,20);const k=x.measureText('Edge states').width;say('Edge states',w-12,20,'right');line(x,[[w-k-38,15],[w-k-20,15]],C.fg,3);
+  say('Berry phase',12,h-11);const bx=22+x.measureText('Berry phase').width+10,by=h-16;for(let i=0;i<24;i++){x.fillStyle=hue2((i+.5)/24*T,1);x.beginPath();x.moveTo(bx,by);x.arc(bx,by,9,-(i+1.1)/24*T,-i/24*T);x.fill()}ball(x,bx,by,4,C.bg)}}});
+const watch=new IntersectionObserver(es=>{for(const e of es){const s=sims.find(o=>o.c===e.target);s.seen=e.isIntersecting;if(s.seen){if(!play&&!s.warm)for(let i=0;i<400;i++)s.step();s.warm=true;s.draw()}}});
+
+// ---- background: two-dimensional Ising magnet, heat-bath updates, with the share of up spins held at the chosen value
+// The phase diagram is exact: Onsager's critical temperature and Yang's spontaneous magnetization.
+const hero=$('home'),field=$('field'),dia=$('dia'),calm=matchMedia('(prefers-reduced-motion:reduce)');calm.addEventListener('change',()=>{if(calm.matches===play)root.querySelector('.still').click()});
+let play=!calm.matches,last=0,temp=.72,share=.5,boost=0,heat=null,glow=1;
+const TC=2/Math.log(1+Math.SQRT2),mag=t=>t>=1?0:Math.pow(1-Math.pow(Math.sinh(2/(t*TC)),-4),.125);
+let rs=(Math.random()*4e9|1)>>>0;const rnd=()=>{rs^=rs<<13;rs>>>=0;rs^=rs>>>17;rs^=rs<<5;rs>>>=0;return rs/4294967296};
+// many: which of seven sizes; beat: seconds between sweeps, slower when there are few spins to watch
+const SIZES=[1,8,32,128,512,2048,0],BEAT=[.8,.45,.3,.16,.08,0,0],BLUR=[0,0,0,1,2,3,3];let many=6,due=0;
+let GW=0,GH=0,cell=7,sp,g,b1,b2,M=0;
+const blur=(a,o)=>{for(let j=0,k=0;j<GH;j++)for(let i=0;i<GW;i++,k++)o[k]=(a[k]*2+a[j*GW+(i+1)%GW]+a[j*GW+(i+GW-1)%GW])/4;for(let j=0,k=0;j<GH;j++)for(let i=0;i<GW;i++,k++)a[k]=(o[k]*2+o[((j+1)%GH)*GW+i]+o[((j+GH-1)%GH)*GW+i])/4};
+const seed=big=>{const n=GW*GH;b1=new Float32Array(n);b2=new Float32Array(n);if(!big)for(let k=0;k<n;k++)sp[k]=rnd()<share?1:-1;else{const w=[];for(let q=0;q<9;q++)w.push([1+(rnd()*4|0),(rnd()*5|0)-2,rnd()*7]);for(let j=0,k=0;j<GH;j++)for(let i=0;i<GW;i++,k++){let v=0;for(const[a,b,c]of w)v+=Math.cos(6.2832*(a*i/GW+b*j/GH)+c);b1[k]=v}const c=[...b1].sort((a,b)=>b-a)[Math.floor(n*share)];for(let k=0;k<n;k++)sp[k]=b1[k]>c?1:-1}M=0;for(let k=0;k<n;k++)M+=sp[k]};
+const sweep=()=>{if(GW*GH===1){sp[0]=M=rnd()<share?1:-1;return}const n=GW*GH,T=temp*TC,R=heat?77/cell:0,hx=heat?heat[0]:0,hy=heat?heat[1]:0,cold=[-4,-2,0,2,4].map(v=>Math.exp(-2*v/T)),hot=[-4,-2,0,2,4].map(v=>Math.exp(-2*v/(2.4*TC)));
+ for(let c=0;c<2;c++)for(let j=0;j<GH;j++){const u=((j+GH-1)%GH)*GW,d=((j+1)%GH)*GW,r=j*GW,B=5*((2*share-1)-M/n),f=Math.exp(-2*B/T);for(let i=(j+c)&1;i<GW;i+=2){const k=r+i,h=(sp[u+i]+sp[d+i]+sp[r+(i+1===GW?0:i+1)]+sp[r+(i?i-1:GW-1)]+4)>>1,w=R&&(i-hx)**2+(j-hy)**2<R*R?hot[h]:cold[h],v=rnd()*(1+w*f)<1?1:-1;M+=v-sp[k];sp[k]=v}}};
+const relax=()=>{for(let k=0;k<sp.length;k++)b1[k]=sp[k];for(let q=0;q<BLUR[many];q++)blur(b1,b2);for(let k=0;k<sp.length;k++)g[k]+=(b1[k]-g[k])*.3};
+const buf=document.createElement('canvas'),bx=buf.getContext('2d');let img;
+const size=()=>{const w=hero.clientWidth,h=hero.clientHeight;cell=Math.max(6,Math.sqrt(w*h/(SIZES[many]||16000)));const a=many?2*Math.max(1,Math.round(w/cell/2)):1,b=many?2*Math.max(1,Math.round(h/cell/2)):1;if(a===GW&&b===GH)return;GW=a;GH=b;sp=new Int8Array(a*b);g=new Float32Array(a*b);seed(many>5);if(many>5)for(let i=0;i<25;i++)sweep();for(let i=0;i<14;i++){if(many>2)sweep();relax()}const q=Math.max(3,Math.sqrt(w*h/85000));buf.width=Math.round(w/q);buf.height=Math.round(h/q);img=bx.createImageData(buf.width,buf.height)};
+const render=()=>{const want=mag(temp)>Math.abs(2*share-1)?1:Math.max(.12,1-Math.max(0,temp-1.02)*6);glow+=(want-glow)*(play?.06:1);const W=buf.width,H=buf.height,D=img.data,wide=hero.clientWidth>900,thin=many?Math.min(1,7.5/cell):1;for(let y=0,p=0;y<H;y++){const v=(y*GH/H-.5+GH)%GH,j=v|0,t=v-j,r0=j*GW,r1=((j+1)%GH)*GW;for(let x=0;x<W;x++,p+=4){const u=(x*GW/W-.5+GW)%GW,i=u|0,s=u-i,i1=i+1===GW?0:i+1,a=g[r0+i],b=g[r0+i1],c=g[r1+i],d=g[r1+i1],top=a+(b-a)*s,bot=c+(d-c)*s,f=top+(bot-top)*t,gx=(b-a)*(1-t)+(d-c)*t,gy=bot-top,m=Math.sqrt(gx*gx+gy*gy);
+ const F=f/thin;let q=F<-.5?0:F>.5?1:F+.5;q=q*q*(3-2*q);let e=0;if(m>.1){const z=F/(m*.62);if(z>-3&&z<3)e=Math.exp(-z*z)*Math.min(1,(m-.1)*8)*(wide&&x<W*.56?.6:.85)*glow}const R=H1[0]+q*(H2[0]-H1[0]),G=H1[1]+q*(H2[1]-H1[1]),B=H1[2]+q*(H2[2]-H1[2]);D[p]=R+(HB[0]-R)*e;D[p+1]=G+(HB[1]-G)*e;D[p+2]=B+(HB[2]-B)*e;D[p+3]=255}}bx.putImageData(img,0,0);
+ for(const c of[field]){const b=c.getBoundingClientRect();if(!b.width||b.bottom<0||b.top>innerHeight)continue;const W2=c.clientWidth,H2=c.clientHeight;if(c.width!==W2||c.height!==H2){c.width=W2;c.height=H2}const x=c.getContext('2d');x.imageSmoothingQuality='high';const k=Math.max(W2/buf.width,H2/buf.height);x.drawImage(buf,0,0,W2,H2);arrows(x,W2,H2)}};
+// while spins are few enough to see, each is drawn as an arrow, up or down
+const arrows=(x,w,h)=>{const a=w/GW,b=h/GH,s=Math.min(a,b),show=Math.min(1,(s-26)/44)*(many?.62:.85);if(show<=0)return;x.lineCap=x.lineJoin='round';for(let j=0;j<GH;j++)for(let i=0;i<GW;i++){const v=g[j*GW+i],l=Math.min(128,s*.3)*v,q=Math.min(128,s*.3),X=many||w<900?(i+.5)*a:w*.566,Y=many||w>=900?(j+.5)*b:h*.27;x.globalAlpha=show*(w<900||many&&X<w*.5?.38:1);x.strokeStyle=v>0?H4:H3;x.lineWidth=Math.max(2,q*.2);x.beginPath();x.moveTo(X,Y+l);x.lineTo(X,Y-l);x.moveTo(X-q*.5,Y-l+q*.5*v);x.lineTo(X,Y-l);x.lineTo(X+q*.5,Y-l+q*.5*v);x.stroke()}x.globalAlpha=1};
+const H3=hue('dt'),H4=hue('on');
+// ---- the phase diagram, which is also the control
+const T0=.5,T1=1.5,pad={l:14,r:14,t:14,b:14};
+const chart=()=>{const w=dia.clientWidth,h=dia.clientHeight,r=Math.min(2,devicePixelRatio||1);if(!w)return;dia.width=w*r;dia.height=h*r;const x=dia.getContext('2d');x.scale(r,r);const X=s=>pad.l+s*(w-pad.l-pad.r),Y=t=>h-pad.b-(t-T0)/(T1-T0)*(h-pad.t-pad.b);
+ x.fillStyle=hue('c1');x.fillRect(pad.l,pad.t,w-pad.l-pad.r,h-pad.t-pad.b);const L=[],R=[];for(let i=0;i<=120;i++){const t=T0+(1-T0)*(1-Math.pow(1-i/120,2.2)),m=mag(t);L.push([X((1-m)/2),Y(t)]);R.push([X((1+m)/2),Y(t)])}const P=[...L,...R.reverse()];x.beginPath();P.forEach(([a,b],i)=>i?x.lineTo(a,b):x.moveTo(a,b));x.fillStyle=hue('c2');x.fill();x.strokeStyle=hue('on');x.lineWidth=2.5;x.lineJoin='round';x.stroke();
+ x.font='600 15px "Anek Latin",sans-serif';x.textAlign='left';x.fillStyle='#fff';x.fillText('Two phases side by side',X(.07),Y(.55));x.fillText('One mixed phase',X(.04),Y(1.37));x.textAlign='center';x.font='14px "Anek Latin",sans-serif';x.fillText('critical point',X(.5),Y(1)-10);x.beginPath();x.arc(X(.5),Y(1),3.5,0,7);x.fill();
+ const a=X(share),b=Y(temp);x.setLineDash([3,4]);x.strokeStyle='#ffffff99';x.lineWidth=1;x.beginPath();x.moveTo(pad.l,b);x.lineTo(a,b);x.lineTo(a,h-pad.b);x.stroke();x.setLineDash([]);x.beginPath();x.arc(a,b,11,0,7);x.fillStyle=hue('on');x.fill();x.lineWidth=3;x.strokeStyle=hue('d');x.stroke()};
+const tell=()=>{$('tp').value=Math.round(temp*100);$('tpo').textContent=temp.toFixed(2)+' Tc';const two=mag(temp)>Math.abs(2*share-1),near=Math.abs(temp-1)<.035&&Math.abs(share-.5)<.08;$('state').textContent=near?'At the critical point':two?'Two phases':'One mixed phase';$('why').textContent=near?'Patches of every size appear at once.':two?'Light and dark regions separate, with a sharp border between them.':temp<1?'Too little of one phase to form its own region.':'Heat keeps the two stirred together.';chart();count()};
+const count=()=>{const n=GW*GH,s=n.toLocaleString('en');$('nn').value=many;$('nno').textContent=many>5?'about '+(Math.round(n/1000)*1000).toLocaleString('en'):s;dia.style.opacity=[.16,.2,.28,.4,.6,.85,1][many];if(many>5)return;const hot=temp>1.15;
+ $('state').textContent=many?s+' spins':'One spin';$('why').textContent=!many?'Alone, it flips at random. There is no such thing as a phase.':hot?'Too hot for neighbours to agree, however many there are.':many<2?'Each now feels its neighbours, but nothing settles.':many<4?'Patches agree for a while, then dissolve.':'Patches grow and last. A border between them starts to mean something.'};
+let story=0;const resize=k=>{many=k;GW=0;size();render();tell()};
+const grow=()=>{clearTimeout(story);temp=.72;share=.5;resize(0);let k=0;const next=()=>{if(dead||!play)return;resize(++k);if(k<6)story=setTimeout(next,[0,1700,1500,1200,1100,1100][k])};if(play)story=setTimeout(next,2600)};
+$('nn').oninput=e=>{clearTimeout(story);resize(+e.target.value)};$('one').onclick=()=>{if(!play)root.querySelector('.still').click();grow()};
+const change=(t,s)=>{temp=Math.max(T0,Math.min(T1,t));share=Math.max(.03,Math.min(.97,s));boost=5;tell();if(!play)still()};
+const still=()=>{clearTimeout(story);for(let i=0;i<(many>3?150:1);i++)sweep();for(let i=0;i<12;i++){sweep();relax()}render()};
+$('tp').oninput=e=>change(e.target.value/100,share);
+const drag=e=>{const b=dia.getBoundingClientRect(),w=dia.clientWidth,h=dia.clientHeight,k=w/b.width;change(T0+(h-pad.b-(e.clientY-b.top)*k)/(h-pad.t-pad.b)*(T1-T0),((e.clientX-b.left)*k-pad.l)/(w-pad.l-pad.r))};
+dia.onpointerdown=e=>{dia.setPointerCapture(e.pointerId);drag(e)};dia.onpointermove=e=>{if(dia.hasPointerCapture(e.pointerId))drag(e)};
+$('presets').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.t)change(+b.dataset.t,.5);else{seed(false);boost=5;if(!play)still()}};
+hero.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||e.target.closest('#dial')){heat=null;return}const b=hero.getBoundingClientRect();heat=[(e.clientX-b.left)/b.width*GW,(e.clientY-b.top)/b.height*GH]});hero.addEventListener('pointerleave',()=>heat=null);
+// ---- behind Activities: the Kuramoto model of synchronization. Each light has its own pace and listens to the average of all.
+// Its colour shows that pace, from violet (slow) to pink (fast).
+// They listen for 44 s, long enough to lock together, then stop for 20 s and drift apart. The threshold is at 0.48.
+const acts=$('activities'),flies=$('flies'),gauss=()=>Math.sqrt(-2*Math.log(1-rnd()))*Math.cos(6.2832*rnd());let FW=0,FH=0,fly=[],clock=0,beat=0,lead=0,near=null,age=0;
+const spark=c=>{const o=document.createElement('canvas');o.width=o.height=64;const x=o.getContext('2d'),q=x.createRadialGradient(32,32,0,32,32,32);for(const[a,b]of[[0,1],[.12,.85],[.3,.22],[1,0]])q.addColorStop(a,veil(c,b));x.fillStyle=q;x.fillRect(0,0,64,64);return o},SPARKS=['#7747d1','#2f73e0','#0c9f8e','#7fae1b','#f0a000','#ff5630','#db3a95'].map(spark);
+const mean=()=>{let c=0,s=0;for(const f of fly){c+=Math.cos(f.p);s+=Math.sin(f.p)}beat=Math.hypot(c,s)/fly.length;lead=Math.atan2(s,c)};
+const drift=d=>{clock+=d;const K=clock%64<44?1.1:0;mean();for(const f of fly){f.p+=d*(f.w+K*beat*Math.sin(lead-f.p));if(near&&(f.x-near[0])**2+(f.y-near[1])**2<9025)f.p+=gauss()*.5}};
+const settle=()=>{const w=flies.clientWidth,h=flies.clientHeight,n=Math.round(w*h/2460);if(!w||w===FW&&h===FH)return!!w;const R=Math.min(1.5,devicePixelRatio||1);flies.width=w*R;flies.height=h*R;FW=w;FH=h;fly=[];age=0;clock=0;for(let i=0;i<n;i++){let b=null,m=-1;for(let t=0;t<14;t++){const x=rnd()*w,y=rnd()*h;let e=1e9;for(const f of fly)e=Math.min(e,(x-f.x)**2+(y-f.y)**2);if(e>m){m=e;b=[x,y]}}const z=gauss();fly.push({x:b[0],y:b[1],p:rnd()*6.2832,w:1.5+.3*z,c:Math.min(6,Math.floor(7/(1+Math.exp(-1.7*z)))),dim:1})}for(let t=play?1.2:25;t>0;t-=.033)drift(.033);return true};
+// lights behind the words stay faint
+const shade=()=>{const o=acts.getBoundingClientRect(),k=FW/o.width,z=document.createRange(),L=[...acts.querySelectorAll('h2,h3,h4,p,a')].map(e=>{if(e.tagName!=='A')z.selectNodeContents(e);const b=(e.tagName==='A'?e:z).getBoundingClientRect();return[(b.left-o.left)*k,(b.top-o.top)*k,(b.right-o.left)*k,(b.bottom-o.top)*k]});for(const f of fly){let d=1e9;for(const[a,b,c,e]of L)d=Math.min(d,Math.hypot(Math.max(a-f.x,0,f.x-c),Math.max(b-f.y,0,f.y-e)));f.dim=.2+.8*Math.min(1,Math.max(0,(d-6)/34))}};
+const twinkle=()=>{const b=flies.getBoundingClientRect();if(b.bottom<0||b.top>innerHeight||!settle())return false;if(age++%45===0||!play)shade();const x=flies.getContext('2d'),R=flies.width/FW;x.setTransform(R,0,0,R,0,0);x.clearRect(0,0,FW,FH);for(const f of fly){const v=Math.pow(.5+.5*Math.cos(f.p),6),s=(18+26*v)*(.6+.4*f.dim),a=(.26+.6*v)*f.dim;x.globalAlpha=a;x.drawImage(SPARKS[f.c],f.x-s/2,f.y-s/2,s,s)}x.globalAlpha=1;return true};
+acts.addEventListener('pointermove',e=>{const b=acts.getBoundingClientRect();near=e.pointerType==='mouse'?[(e.clientX-b.left)*FW/b.width,(e.clientY-b.top)*FH/b.height]:null});acts.addEventListener('pointerleave',()=>near=null);
+// ---- footer: the kicked top at k = 2.3 (turn a quarter circle, then twist by kX), seen as height against longitude.
+// Regular orbits trace loops; chaotic ones, told apart by how fast two close starts separate, scatter as dots.
+// The picture is a map of a sphere. Dragging turns the sphere, so that the point under the cursor follows it.
+const tail=$('tail'),SPAN=2.5;let TW=0,TH=0,dots=null,total=0,shown=0,drawn=0,pic=null,turn=[1,0,0,0,1,0,0,0,1],spin=null,held=null;
+const topKick=v=>{const c=Math.cos(2.3*v[0]),s=Math.sin(2.3*v[0]);return[v[2]*c+v[1]*s,v[1]*c-v[2]*s,-v[0]]};
+const portrait=()=>{const w=tail.clientWidth,h=tail.clientHeight;if(!w||!h)return false;if(w===TW&&h===TH)return true;TW=w;TH=h;drawn=0;const R=2;tail.width=Math.round(w*R);tail.height=Math.round(h*R);pic=tail.getContext('2d').createImageData(tail.width,tail.height);if(dots)return true;
+ const N=w>600?1100:600,n=w>600?230:110,L=[];for(let i=0;i<13;i++)for(let k=0;k<20;k++)L.push([(i+rnd())/13*1.96-.98,(k+rnd())/20*6.2832]);for(const z of[.05,.12,.2,.28,.36,.41])for(const o of[1.5708,-1.5708])L.push([z,o+z*.95],[-z,o-z*.95]);
+ const runs=L.map(([z,a],q)=>{const s=Math.sqrt(1-z*z);let v=[s*Math.cos(a),s*Math.sin(a),z],u=[s*Math.cos(a+1e-7),s*Math.sin(a+1e-7),z],p=v;for(let i=0;i<140;i++){v=topKick(v);u=topKick(u)}return{v:p,c:q%4,wild:Math.hypot(v[0]-u[0],v[1]-u[1],v[2]-u[2])>3e-4}});
+ dots=new Float32Array(L.length*N*5);total=0;for(let i=0;i<N;i++)for(const o of runs){if(o.wild&&i>=n)continue;const v=o.v=topKick(o.v),k=total++*5;dots[k]=v[0];dots[k+1]=v[1];dots[k+2]=v[2];dots[k+3]=o.c+(o.wild?4:0);dots[k+4]=rnd()}return true};
+// it draws itself in about six seconds when first seen; after a turn, everything is drawn afresh
+const trace=()=>{const b=tail.getBoundingClientRect();if(b.bottom<0||b.top>innerHeight||!portrait())return;if(spin&&!held){swing(spin[0],spin[1],spin[2],spin[3]);spin[3]*=.94;if(spin[3]<.0006)spin=null}
+ shown=play?Math.min(total,shown+Math.ceil(total/180)):total;if(drawn>=shown)return;const W=tail.width,H=tail.height,D=pic.data,wide=TW>600,s=2,P=[nums('on'),nums('dt'),[255,255,255],nums('ac')],m=turn;if(!drawn)D.fill(0);
+ for(let k=drawn*5,E=shown*5;k<E;k+=5){const x=dots[k],y=dots[k+1],z=dots[k+2],v=m[3]*x+m[4]*y+m[5]*z;if(v<=0)continue;const u=m[0]*x+m[1]*y+m[2]*z;if(u>3.01*v||u<-3.01*v)continue;const q=(m[6]*x+m[7]*y+m[8]*z+1)/2,r=.5-Math.atan2(-u,v)/SPAN,kind=dots[k+3],wild=kind>3,c=wild?kind-4:kind;let f=wide?(q-.07)/.34:r*TH/70;if(f<=0)continue;if(f<1&&dots[k+4]>(wild?f*f:f))continue;
+  const X=q*W|0,Y=r*H|0,al=wild?.42:c===2?.6:.75,col=P[c];for(let j=0;j<s;j++)for(let i=0;i<s;i++){const xx=X+i,yy=Y+j;if(xx<0||xx>=W||yy<0||yy>=H)continue;const o=(yy*W+xx)*4;D[o]=col[0];D[o+1]=col[1];D[o+2]=col[2];const old=D[o+3]/255;D[o+3]=255*(old+(1-old)*al)}}
+ drawn=shown;tail.getContext('2d').putImageData(pic,0,0)};
+// turn by an angle about an axis
+const swing=(x,y,z,a)=>{const c=Math.cos(a),s=Math.sin(a),t=1-c,A=[t*x*x+c,t*x*y-s*z,t*x*z+s*y,t*x*y+s*z,t*y*y+c,t*y*z-s*x,t*x*z-s*y,t*y*z+s*x,t*z*z+c],B=turn;turn=[0,1,2,3,4,5,6,7,8].map(i=>{const r=3*(i/3|0),q=i%3;return A[r]*B[q]+A[r+1]*B[q+3]+A[r+2]*B[q+6]});drawn=0};
+const place=e=>{const b=tail.getBoundingClientRect(),z=Math.max(-.97,Math.min(.97,2*(e.clientX-b.left)/b.width-1)),a=1.5708+(.5-(e.clientY-b.top)/b.height)*SPAN,s=Math.sqrt(1-z*z);return[s*Math.cos(a),s*Math.sin(a),z]};
+tail.onpointerdown=e=>{tail.setPointerCapture(e.pointerId);held=place(e);spin=null;tail.style.cursor='grabbing'};
+tail.onpointermove=e=>{if(!held)return;const n=place(e),x=held[1]*n[2]-held[2]*n[1],y=held[2]*n[0]-held[0]*n[2],z=held[0]*n[1]-held[1]*n[0],s=Math.hypot(x,y,z);held=n;if(s<1e-6)return;const a=Math.asin(Math.min(1,s));spin=[x/s,y/s,z/s,Math.min(.12,a),e.timeStamp];swing(x/s,y/s,z/s,a);if(!play)trace()};
+tail.onpointerup=tail.onpointercancel=e=>{held=null;tail.style.cursor='';if(!play||!spin||e.timeStamp-spin[4]>80)spin=null};
+const live=()=>hero.getBoundingClientRect().bottom>0;
+const tick=t=>{if(!play||dead)return;if(t-last>32){const d=Math.min(.1,(t-last)/1000);last=t;if(live()){due-=d;const n=BEAT[many]?(due>0?0:1):boost>0?7:1,e=performance.now();if(due<=0)due=BEAT[many];boost-=d;for(let i=0;i<n&&performance.now()-e<9;i++)sweep();relax();render()}for(const s of sims)if(s.seen){s.step();s.draw()}if(twinkle())drift(d);trace()}requestAnimationFrame(tick)};
+const stills=root.querySelectorAll('.still'),label=()=>stills.forEach(b=>b.textContent=play?'Pause motion':'Play motion');
+for(const b of stills)b.onclick=()=>{play=!play;label();if(play){last=performance.now();requestAnimationFrame(tick)}};
+const fitAll=()=>{size();render();chart();twinkle();trace();for(const s of sims)if(s.seen)s.draw()};
+new ResizeObserver(fitAll).observe(hero);document.fonts?.ready.then(chart);addEventListener('scroll',()=>{if(!dead&&!play){if(live())render();twinkle();trace()}},{passive:true});
+for(const s of sims)watch.observe(s.c);label();size();tell();render();requestAnimationFrame(tick);
+
+// ---- team search and topics
+let topic='.',name='';const people=[...root.querySelectorAll('.who')],chips=[...root.querySelectorAll('[data-f]')],said=$('cnt').textContent,about=p=>p.querySelector('p').textContent,title=p=>p.querySelector('h4').textContent,
+ fields=chips.slice(1).map(c=>[c.textContent,new RegExp(c.dataset.f,'i')]),does=people.map(p=>fields.filter(([,r])=>r.test(about(p))).map(([n])=>n));
+// lit: in full colour. dim: faded, only while a topic or a search is on
+const show=(on,fade)=>people.forEach((p,i)=>{p.classList.toggle('lit',!!on&&on(p,i));p.classList.toggle('dim',!!on&&fade&&!on(p,i))});
+const list=()=>{const q=$('q').value.trim().toLowerCase(),re=new RegExp(topic,'i');if(topic==='.'&&!q){show(null);$('cnt').textContent=said;return}const on=p=>re.test(about(p))&&(title(p)+' '+about(p)).toLowerCase().includes(q),n=people.filter(on).length;show(on,true);$('cnt').textContent=n?`${topic==='.'?'':name+': '}${n} of ${people.length} people`:'No one matches. Try another word or choose Everyone.'};
+for(const c of chips)c.onclick=()=>{topic=c.dataset.f;name=c.textContent;for(const d of chips)d.setAttribute('aria-pressed',d===c);list()};$('q').oninput=list;
+people.forEach((p,i)=>{p.onpointerenter=()=>{if(topic!=='.'||$('q').value.trim())return;const same=does.map((d,j)=>j===i||d.some(n=>does[i].includes(n))),n=same.filter(Boolean).length-1;show((_,j)=>same[j],false);$('cnt').textContent=n?`${title(p)} shares a topic with ${n} ${n===1?'other':'others'}: ${does[i].join(', ')}`:title(p)};p.onpointerleave=()=>list()});
+
+if(play)grow();
+return ()=>{dead=true;clearTimeout(story);watch.disconnect()};
+}
+document.getElementById('year').textContent=Math.max(2026,new Date().getFullYear());
+boot(document.getElementById('page'),'Magma');
+</script>
+</body>
+</html>
